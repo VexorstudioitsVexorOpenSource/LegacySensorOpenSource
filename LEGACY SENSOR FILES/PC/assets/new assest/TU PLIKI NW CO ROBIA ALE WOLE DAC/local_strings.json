@@ -1,0 +1,2758 @@
+{
+  "901000": {
+    "en-US": "Ariana Grande Collection",
+    "pt-BR": "Coleção Ariana Grande",
+    "es-ES": "Colección Ariana Grande",
+    "fr-FR": "Collection Ariana Grande"
+  },
+  "901001": {
+    "en-US": "Dance to the greatest hits by Ariana Grande!",
+    "pt-BR": "Dance os maiores sucessos de Ariana Grande!",
+    "es-ES": "¡Baila los grandes éxitos de Ariana Grande!",
+    "fr-FR": "Dansez sur les plus grands succès d’Ariana Grande !"
+  },
+  "901002": {
+    "en-US": "Most Popular Hits",
+    "pt-BR": "Músicas Mais Populares",
+    "es-ES": "Canciones más populares",
+    "fr-FR": "Titres les plus populaires"
+  },
+  "901003": {
+    "en-US": "The most danced tracks in Just Dance!",
+    "pt-BR": "As músicas mais dançadas no Just Dance!",
+    "es-ES": "¡Las canciones más bailadas en Just Dance!",
+    "fr-FR": "Les titres les plus dansés dans Just Dance !"
+  },
+  "901004": {
+    "en-US": "Pop Party",
+    "pt-BR": "Pop Party",
+    "es-ES": "Fiesta Pop",
+    "fr-FR": "Soirée Pop"
+  },
+  "901005": {
+    "en-US": "Non-stop party anthems to keep everyone dancing!",
+    "pt-BR": "Hinos de festa sem parar para todo mundo dançar!",
+    "es-ES": "¡Fiesta sin parar para poner a todos a bailar!",
+    "fr-FR": "Des hymnes de fête pour faire danser tout le monde !"
+  },
+  "901006": {
+    "en-US": "Sweat & Workout",
+    "pt-BR": "Suor e Treino",
+    "es-ES": "Entrenamiento y sudor",
+    "fr-FR": "Fitness et transpiration"
+  },
+  "901007": {
+    "en-US": "High energy cardio routines to break a sweat!",
+    "pt-BR": "Rotinas de cardio de alta energia para suar a camisa!",
+    "es-ES": "¡Rutinas de cardio de alta energía para sudar la camiseta!",
+    "fr-FR": "Des chorégraphies cardio intenses pour vous dépenser !"
+  },
+  "900001": {
+    "es-ES": "Canciones",
+    "en-US": "Songs",
+    "pt-BR": "Músicas",
+    "fr-FR": "Chansons"
+  },
+  "900002": {
+    "es-ES": "Playlists",
+    "en-US": "Playlists",
+    "pt-BR": "Playlists",
+    "fr-FR": "Playlists"
+  },
+  "900101": {
+    "es-ES": "Colección Ariana Grande",
+    "en-US": "Ariana Grande Collection",
+    "pt-BR": "Coleção Ariana Grande",
+    "fr-FR": "Collection Ariana Grande"
+  },
+  "900102": {
+    "es-ES": "Descubre la playlist",
+    "en-US": "Discover the playlist",
+    "pt-BR": "Descubra a playlist",
+    "fr-FR": "Découvrir la playlist"
+  },
+  "666976380": {
+    "en-US": "AFK",
+    "es-ES": "AFK"
+  },
+  "711750983": {
+    "en-US": "Angry",
+    "es-ES": "Angry"
+  },
+  "717603421": {
+    "en-US": "Awe Discovery",
+    "es-ES": "Awe Discovery"
+  },
+  "574715436": {
+    "en-US": "Bedtime",
+    "es-ES": "Bedtime"
+  },
+  "583459978": {
+    "en-US": "Being Proud",
+    "es-ES": "Being Proud"
+  },
+  "548958540": {
+    "en-US": "Bloody Dance",
+    "es-ES": "Bloody Dance"
+  },
+  "625432042": {
+    "en-US": "Cheesy Laugh",
+    "es-ES": "Cheesy Laugh"
+  },
+  "646815101": {
+    "en-US": "Come On",
+    "es-ES": "Come On"
+  },
+  "746447631": {
+    "en-US": "Cool Girl",
+    "es-ES": "Cool Girl"
+  },
+  "644170665": {
+    "en-US": "Crazy",
+    "es-ES": "Crazy"
+  },
+  "552040642": {
+    "en-US": "Crying",
+    "es-ES": "Crying"
+  },
+  "725174069": {
+    "en-US": "Crystal",
+    "es-ES": "Crystal"
+  },
+  "551727638": {
+    "en-US": "Dont Know",
+    "es-ES": "Dont Know"
+  },
+  "786467588": {
+    "en-US": "Ecstatic",
+    "es-ES": "Ecstatic"
+  },
+  "562460673": {
+    "en-US": "Epic Sax",
+    "es-ES": "Epic Sax"
+  },
+  "656482224": {
+    "en-US": "Evil Laugh",
+    "es-ES": "Evil Laugh"
+  },
+  "713140009": {
+    "en-US": "Exhausted",
+    "es-ES": "Exhausted"
+  },
+  "618705432": {
+    "en-US": "Eyepatch Pirate",
+    "es-ES": "Eyepatch Pirate"
+  },
+  "677858769": {
+    "en-US": "Farniente",
+    "es-ES": "Farniente"
+  },
+  "787616627": {
+    "en-US": "Get Ready",
+    "es-ES": "Get Ready"
+  },
+  "801779354": {
+    "en-US": "Happy",
+    "es-ES": "Happy"
+  },
+  "593712395": {
+    "en-US": "High Five",
+    "es-ES": "High Five"
+  },
+  "666910514": {
+    "en-US": "Hot As Hell",
+    "es-ES": "Hot As Hell"
+  },
+  "689194064": {
+    "en-US": "Hurrah",
+    "es-ES": "Hurrah"
+  },
+  "750073399": {
+    "en-US": "Impatient",
+    "es-ES": "Impatient"
+  },
+  "754013770": {
+    "en-US": "In Love",
+    "es-ES": "In Love"
+  },
+  "717462874": {
+    "en-US": "Incredible",
+    "es-ES": "Incredible"
+  },
+  "581873136": {
+    "en-US": "Korean Heart",
+    "es-ES": "Korean Heart"
+  },
+  "681098191": {
+    "en-US": "Laughing",
+    "es-ES": "Laughing"
+  },
+  "722046965": {
+    "en-US": "Loving It",
+    "es-ES": "Loving It"
+  },
+  "673618436": {
+    "en-US": "Lyre Nymph",
+    "es-ES": "Lyre Nymph"
+  },
+  "639067417": {
+    "en-US": "Make Eyes",
+    "es-ES": "Make Eyes"
+  },
+  "658128826": {
+    "en-US": "Making Wish",
+    "es-ES": "Making Wish"
+  },
+  "786955192": {
+    "en-US": "Millenial Heart",
+    "es-ES": "Millenial Heart"
+  },
+  "575464825": {
+    "en-US": "Miss You",
+    "es-ES": "Miss You"
+  },
+  "804489219": {
+    "en-US": "OMGGlasses",
+    "es-ES": "OMGGlasses"
+  },
+  "676277094": {
+    "en-US": "One Last Love",
+    "es-ES": "One Last Love"
+  },
+  "599296483": {
+    "en-US": "Oopsie",
+    "es-ES": "Oopsie"
+  },
+  "540764338": {
+    "en-US": "Painting",
+    "es-ES": "Painting"
+  },
+  "671686184": {
+    "en-US": "Pick Up Phone",
+    "es-ES": "Pick Up Phone"
+  },
+  "735052282": {
+    "en-US": "Proud Of You",
+    "es-ES": "Proud Of You"
+  },
+  "555861476": {
+    "en-US": "Rainbow",
+    "es-ES": "Rainbow"
+  },
+  "713773602": {
+    "en-US": "Raise My Glass",
+    "es-ES": "Raise My Glass"
+  },
+  "669333168": {
+    "en-US": "Rock",
+    "es-ES": "Rock"
+  },
+  "588976192": {
+    "en-US": "Screaming",
+    "es-ES": "Screaming"
+  },
+  "580736175": {
+    "en-US": "Secret",
+    "es-ES": "Secret"
+  },
+  "604239737": {
+    "en-US": "Self Care Cup",
+    "es-ES": "Self Care Cup"
+  },
+  "707989879": {
+    "en-US": "Selfie",
+    "es-ES": "Selfie"
+  },
+  "541698873": {
+    "en-US": "Send Texto",
+    "es-ES": "Send Texto"
+  },
+  "570270198": {
+    "en-US": "Sending Kiss",
+    "es-ES": "Sending Kiss"
+  },
+  "746964528": {
+    "en-US": "Show Off",
+    "es-ES": "Show Off"
+  },
+  "745692352": {
+    "en-US": "Speechless",
+    "es-ES": "Speechless"
+  },
+  "734378555": {
+    "en-US": "Step Mother Tongue",
+    "es-ES": "Step Mother Tongue"
+  },
+  "560034462": {
+    "en-US": "Sulking",
+    "es-ES": "Sulking"
+  },
+  "688347362": {
+    "en-US": "Surprised",
+    "es-ES": "Surprised"
+  },
+  "547615766": {
+    "en-US": "Taunt",
+    "es-ES": "Taunt"
+  },
+  "762937793": {
+    "en-US": "Thanks",
+    "es-ES": "Thanks"
+  },
+  "706951992": {
+    "en-US": "Thinking",
+    "es-ES": "Thinking"
+  },
+  "618905038": {
+    "en-US": "Tough Luck",
+    "es-ES": "Tough Luck"
+  },
+  "741422847": {
+    "en-US": "Turn Evil",
+    "es-ES": "Turn Evil"
+  },
+  "567027089": {
+    "en-US": "Unicorn Lover",
+    "es-ES": "Unicorn Lover"
+  },
+  "651121515": {
+    "en-US": "Vampire Smile",
+    "es-ES": "Vampire Smile"
+  },
+  "640731713": {
+    "en-US": "Vibing",
+    "es-ES": "Vibing"
+  },
+  "679615045": {
+    "en-US": "Victory",
+    "es-ES": "Victory"
+  },
+  "682012291": {
+    "en-US": "Want ARose",
+    "es-ES": "Want ARose"
+  },
+  "538080004": {
+    "en-US": "Waving Fan",
+    "es-ES": "Waving Fan"
+  },
+  "706060303": {
+    "en-US": "What AHeat",
+    "es-ES": "What AHeat"
+  },
+  "701747267": {
+    "en-US": "Wink",
+    "es-ES": "Wink"
+  },
+  "630786510": {
+    "en-US": "Xmas Gift",
+    "es-ES": "Xmas Gift"
+  },
+  "577942586": {
+    "en-US": "Burning Hearts",
+    "es-ES": "Burning Hearts"
+  },
+  "636275093": {
+    "en-US": "Buterfly",
+    "es-ES": "Buterfly"
+  },
+  "795541814": {
+    "en-US": "Celebration Spotlight",
+    "es-ES": "Celebration Spotlight"
+  },
+  "625094312": {
+    "en-US": "Cool Traveler",
+    "es-ES": "Cool Traveler"
+  },
+  "569550414": {
+    "en-US": "Dove Laurel",
+    "es-ES": "Dove Laurel"
+  },
+  "778699867": {
+    "en-US": "EDM",
+    "es-ES": "EDM"
+  },
+  "614274850": {
+    "en-US": "Festive Confetti",
+    "es-ES": "Festive Confetti"
+  },
+  "630856654": {
+    "en-US": "Firework",
+    "es-ES": "Firework"
+  },
+  "714792331": {
+    "en-US": "Flower",
+    "es-ES": "Flower"
+  },
+  "739169891": {
+    "en-US": "Ghost",
+    "es-ES": "Ghost"
+  },
+  "775413373": {
+    "en-US": "Handdraw",
+    "es-ES": "Handdraw"
+  },
+  "761594593": {
+    "en-US": "Ice",
+    "es-ES": "Ice"
+  },
+  "559340168": {
+    "en-US": "Lantern",
+    "es-ES": "Lantern"
+  },
+  "661622638": {
+    "en-US": "Magic Light",
+    "es-ES": "Magic Light"
+  },
+  "742648778": {
+    "en-US": "Magic",
+    "es-ES": "Magic"
+  },
+  "640266317": {
+    "en-US": "Neon",
+    "es-ES": "Neon"
+  },
+  "766370079": {
+    "en-US": "Pixelate",
+    "es-ES": "Pixelate"
+  },
+  "777141347": {
+    "en-US": "Rainbow",
+    "es-ES": "Rainbow"
+  },
+  "770241391": {
+    "en-US": "Roses And Thorns",
+    "es-ES": "Roses And Thorns"
+  },
+  "556585691": {
+    "en-US": "Space",
+    "es-ES": "Space"
+  },
+  "584850787": {
+    "en-US": "Wildwest",
+    "es-ES": "Wildwest"
+  },
+  "798242967": {
+    "en-US": "Zodiac",
+    "es-ES": "Zodiac"
+  },
+  "677126214": {
+    "en-US": "All The Good Girls Phoenix",
+    "es-ES": "All The Good Girls Phoenix"
+  },
+  "549831666": {
+    "en-US": "All The Good Girls Phoenix Supernova",
+    "es-ES": "All The Good Girls Phoenix Supernova"
+  },
+  "786974186": {
+    "en-US": "Always Look On Cthylla",
+    "es-ES": "Always Look On Cthylla"
+  },
+  "755209792": {
+    "en-US": "Always Look On Cthylla Cthulhu",
+    "es-ES": "Always Look On Cthylla Cthulhu"
+  },
+  "656871537": {
+    "en-US": "Animals Dualis",
+    "es-ES": "Animals Dualis"
+  },
+  "641802650": {
+    "en-US": "Animals Dualis Centurion",
+    "es-ES": "Animals Dualis Centurion"
+  },
+  "694170499": {
+    "en-US": "Bang2019 General Jae",
+    "es-ES": "Bang2019 General Jae"
+  },
+  "671343534": {
+    "en-US": "Bang2019 General Jae Emperor",
+    "es-ES": "Bang2019 General Jae Emperor"
+  },
+  "772550351": {
+    "en-US": "Bloody Mary Felicia",
+    "es-ES": "Bloody Mary Felicia"
+  },
+  "710816594": {
+    "en-US": "Boombayah So",
+    "es-ES": "Boombayah So"
+  },
+  "800492078": {
+    "en-US": "Boombayah So Red Panda",
+    "es-ES": "Boombayah So Red Panda"
+  },
+  "712467176": {
+    "en-US": "Boombayah So Splash",
+    "es-ES": "Boombayah So Splash"
+  },
+  "692434561": {
+    "en-US": "Buttons Onyx",
+    "es-ES": "Buttons Onyx"
+  },
+  "675630245": {
+    "en-US": "Buttons Onyx Genie",
+    "es-ES": "Buttons Onyx Genie"
+  },
+  "580392758": {
+    "en-US": "Cant Stop The Feeling Sara Bucolic",
+    "es-ES": "Cant Stop The Feeling Sara Bucolic"
+  },
+  "661838351": {
+    "en-US": "Cant Stop The Feeling Wanderlust Pirate",
+    "es-ES": "Cant Stop The Feeling Wanderlust Pirate"
+  },
+  "718253662": {
+    "en-US": "Cant Stop The Feeling Wanderlust Chosen One",
+    "es-ES": "Cant Stop The Feeling Wanderlust Chosen One"
+  },
+  "564023599": {
+    "en-US": "Captain Crimson",
+    "es-ES": "Captain Crimson"
+  },
+  "600460492": {
+    "en-US": "Chiwawa Inugami",
+    "es-ES": "Chiwawa Inugami"
+  },
+  "739063862": {
+    "en-US": "Chiwawa Inugami Cake",
+    "es-ES": "Chiwawa Inugami Cake"
+  },
+  "735383419": {
+    "en-US": "Chiwawa Inugami Donut",
+    "es-ES": "Chiwawa Inugami Donut"
+  },
+  "777181997": {
+    "en-US": "Cmon Panda Tennis",
+    "es-ES": "Cmon Panda Tennis"
+  },
+  "693928069": {
+    "en-US": "Dahlia",
+    "es-ES": "Dahlia"
+  },
+  "750014848": {
+    "en-US": "Dance Monkey Kym Noe",
+    "es-ES": "Dance Monkey Kym Noe"
+  },
+  "541279773": {
+    "en-US": "Dance Monkey Kym Noe Halloween",
+    "es-ES": "Dance Monkey Kym Noe Halloween"
+  },
+  "779854142": {
+    "en-US": "Dogs Out Doggo",
+    "es-ES": "Dogs Out Doggo"
+  },
+  "675056354": {
+    "en-US": "Dont Stop Me The Showman Bard",
+    "es-ES": "Dont Stop Me The Showman Bard"
+  },
+  "721614134": {
+    "en-US": "Dont Stop Me The Showman",
+    "es-ES": "Dont Stop Me The Showman"
+  },
+  "705880830": {
+    "en-US": "Dynamite Joy Ce",
+    "es-ES": "Dynamite Joy Ce"
+  },
+  "688665349": {
+    "en-US": "Dynamite Joy Ce Butter",
+    "es-ES": "Dynamite Joy Ce Butter"
+  },
+  "652402836": {
+    "en-US": "Epsilon Alternate",
+    "es-ES": "Epsilon Alternate"
+  },
+  "709126575": {
+    "en-US": "Epsilon",
+    "es-ES": "Epsilon"
+  },
+  "644235188": {
+    "en-US": "Euphoria Crystal",
+    "es-ES": "Euphoria Crystal"
+  },
+  "570999254": {
+    "en-US": "Finesse Yakini",
+    "es-ES": "Finesse Yakini"
+  },
+  "746885786": {
+    "en-US": "Finesse Yakini Journalist",
+    "es-ES": "Finesse Yakini Journalist"
+  },
+  "583428895": {
+    "en-US": "Give That Wolf James",
+    "es-ES": "Give That Wolf James"
+  },
+  "672391313": {
+    "en-US": "Hot NCold The Bride",
+    "es-ES": "Hot NCold The Bride"
+  },
+  "646083102": {
+    "en-US": "Hot NCold The Bride Psycho",
+    "es-ES": "Hot NCold The Bride Psycho"
+  },
+  "579586779": {
+    "en-US": "How You Like That Kassy",
+    "es-ES": "How You Like That Kassy"
+  },
+  "693504940": {
+    "en-US": "How You Like That Kassy Classic",
+    "es-ES": "How You Like That Kassy Classic"
+  },
+  "727185014": {
+    "en-US": "IWanna Dance April",
+    "es-ES": "IWanna Dance April"
+  },
+  "676670369": {
+    "en-US": "IWanna Dance April Party",
+    "es-ES": "IWanna Dance April Party"
+  },
+  "596192758": {
+    "en-US": "Icona Shard",
+    "es-ES": "Icona Shard"
+  },
+  "708058535": {
+    "en-US": "In The Navy Chatty Bird",
+    "es-ES": "In The Navy Chatty Bird"
+  },
+  "724737191": {
+    "en-US": "In The Navy Chatty Bird Raven",
+    "es-ES": "In The Navy Chatty Bird Raven"
+  },
+  "795769034": {
+    "en-US": "Kuliki Kulikita Cat",
+    "es-ES": "Kuliki Kulikita Cat"
+  },
+  "593209645": {
+    "en-US": "Kuliki Kulikita Cat Fluffy",
+    "es-ES": "Kuliki Kulikita Cat Fluffy"
+  },
+  "607785904": {
+    "en-US": "Kuliki Kulikita Cat Punk",
+    "es-ES": "Kuliki Kulikita Cat Punk"
+  },
+  "632682953": {
+    "en-US": "Lilas",
+    "es-ES": "Lilas"
+  },
+  "782399128": {
+    "en-US": "Locket Out Jack Rose Romantic",
+    "es-ES": "Locket Out Jack Rose Romantic"
+  },
+  "663027402": {
+    "en-US": "Locket Out Jack Rose Child",
+    "es-ES": "Locket Out Jack Rose Child"
+  },
+  "723067858": {
+    "en-US": "Ma Itu Kan Dake",
+    "es-ES": "Ma Itu Kan Dake"
+  },
+  "538971380": {
+    "en-US": "Make It Jingle Rudolf",
+    "es-ES": "Make It Jingle Rudolf"
+  },
+  "553083080": {
+    "en-US": "Maneater Lilith",
+    "es-ES": "Maneater Lilith"
+  },
+  "579926769": {
+    "en-US": "Mighty Real Scarlet Gold",
+    "es-ES": "Mighty Real Scarlet Gold"
+  },
+  "668943103": {
+    "en-US": "Mighty Real Scarlet Gold Samson Garnet",
+    "es-ES": "Mighty Real Scarlet Gold Samson Garnet"
+  },
+  "669009433": {
+    "en-US": "Mood Polo",
+    "es-ES": "Mood Polo"
+  },
+  "698677062": {
+    "en-US": "Mood Polo Explorer",
+    "es-ES": "Mood Polo Explorer"
+  },
+  "667966400": {
+    "en-US": "Mood Polo Splash",
+    "es-ES": "Mood Polo Splash"
+  },
+  "737038226": {
+    "en-US": "More Alt Seraphine",
+    "es-ES": "More Alt Seraphine"
+  },
+  "602732583": {
+    "en-US": "Neo",
+    "es-ES": "Neo"
+  },
+  "748827571": {
+    "en-US": "Party Sara Human",
+    "es-ES": "Party Sara Human"
+  },
+  "588580365": {
+    "en-US": "Physical Brezziana Holiday",
+    "es-ES": "Physical Brezziana Holiday"
+  },
+  "587374237": {
+    "en-US": "Physical Brezziana Ultimate",
+    "es-ES": "Physical Brezziana Ultimate"
+  },
+  "600163398": {
+    "en-US": "Playground Jinx",
+    "es-ES": "Playground Jinx"
+  },
+  "748906421": {
+    "en-US": "Que Tire Pa Lante Savelina Fuego",
+    "es-ES": "Que Tire Pa Lante Savelina Fuego"
+  },
+  "647744930": {
+    "en-US": "Rasputin Rasputin",
+    "es-ES": "Rasputin Rasputin"
+  },
+  "580358163": {
+    "en-US": "Rasputin Rasputin Groom",
+    "es-ES": "Rasputin Rasputin Groom"
+  },
+  "743241580": {
+    "en-US": "Rather Be Master Panda",
+    "es-ES": "Rather Be Master Panda"
+  },
+  "779153797": {
+    "en-US": "Rather Be Mihaly Solar Punk",
+    "es-ES": "Rather Be Mihaly Solar Punk"
+  },
+  "717915315": {
+    "en-US": "Rather Be Mihaly Flow",
+    "es-ES": "Rather Be Mihaly Flow"
+  },
+  "648608105": {
+    "en-US": "Rock Your Body Traveller",
+    "es-ES": "Rock Your Body Traveller"
+  },
+  "575934322": {
+    "en-US": "Scream NShout Alamar",
+    "es-ES": "Scream NShout Alamar"
+  },
+  "690679665": {
+    "en-US": "Slo Mo Esterella",
+    "es-ES": "Slo Mo Esterella"
+  },
+  "566250493": {
+    "en-US": "Soy Yo Niki",
+    "es-ES": "Soy Yo Niki"
+  },
+  "711166860": {
+    "en-US": "Soy Yo Niki Red Hiding Hood",
+    "es-ES": "Soy Yo Niki Red Hiding Hood"
+  },
+  "734733577": {
+    "en-US": "Starships Oneeka",
+    "es-ES": "Starships Oneeka"
+  },
+  "683027961": {
+    "en-US": "Starships Oneeka Unicorn",
+    "es-ES": "Starships Oneeka Unicorn"
+  },
+  "758153886": {
+    "en-US": "Sunroof Scotty",
+    "es-ES": "Sunroof Scotty"
+  },
+  "564905672": {
+    "en-US": "TGIFLiza Friday",
+    "es-ES": "TGIFLiza Friday"
+  },
+  "800307549": {
+    "en-US": "Think About Things Flake",
+    "es-ES": "Think About Things Flake"
+  },
+  "665361147": {
+    "en-US": "Think About Things Flake Wood Elf",
+    "es-ES": "Think About Things Flake Wood Elf"
+  },
+  "605085303": {
+    "en-US": "Toxic Agent D",
+    "es-ES": "Toxic Agent D"
+  },
+  "714190757": {
+    "en-US": "Toxic Agent D Nurse",
+    "es-ES": "Toxic Agent D Nurse"
+  },
+  "786015092": {
+    "en-US": "Toxic Agent D Spy",
+    "es-ES": "Toxic Agent D Spy"
+  },
+  "610651855": {
+    "en-US": "Toy Nest",
+    "es-ES": "Toy Nest"
+  },
+  "548487811": {
+    "en-US": "Unai",
+    "es-ES": "Unai"
+  },
+  "678515465": {
+    "en-US": "Whine Up Gabriela",
+    "es-ES": "Whine Up Gabriela"
+  },
+  "795003740": {
+    "en-US": "Whine Up Gabriela Graffiti",
+    "es-ES": "Whine Up Gabriela Graffiti"
+  },
+  "662022115": {
+    "en-US": "Witch Night Swan",
+    "es-ES": "Witch Night Swan"
+  },
+  "744342235": {
+    "en-US": "Without Me Alt Amanita",
+    "es-ES": "Without Me Alt Amanita"
+  },
+  "742333959": {
+    "en-US": "Without Me Alt Amanita Daphne Lantana",
+    "es-ES": "Without Me Alt Amanita Daphne Lantana"
+  },
+  "703992728": {
+    "en-US": "Without Me Hairman",
+    "es-ES": "Without Me Hairman"
+  },
+  "731706931": {
+    "en-US": "Without Me Hairman Future",
+    "es-ES": "Without Me Hairman Future"
+  },
+  "554142061": {
+    "en-US": "You Should Sara",
+    "es-ES": "You Should Sara"
+  },
+  "766935461": {
+    "en-US": "Zenit Michiya",
+    "es-ES": "Zenit Michiya"
+  },
+  "771303315": {
+    "en-US": "Zenit Michiya Sakura",
+    "es-ES": "Zenit Michiya Sakura"
+  },
+  "793138249": {
+    "en-US": "Aqua",
+    "es-ES": "Aqua"
+  },
+  "747226255": {
+    "en-US": "Candy",
+    "es-ES": "Candy"
+  },
+  "539169316": {
+    "en-US": "Celebration",
+    "es-ES": "Celebration"
+  },
+  "766009183": {
+    "en-US": "Christmas",
+    "es-ES": "Christmas"
+  },
+  "743133015": {
+    "en-US": "Confetti",
+    "es-ES": "Confetti"
+  },
+  "679885358": {
+    "en-US": "Flamepassion",
+    "es-ES": "Flamepassion"
+  },
+  "589755661": {
+    "en-US": "Flower",
+    "es-ES": "Flower"
+  },
+  "540672706": {
+    "en-US": "Glitter",
+    "es-ES": "Glitter"
+  },
+  "697140088": {
+    "en-US": "Halloween",
+    "es-ES": "Halloween"
+  },
+  "684734910": {
+    "en-US": "Heartlove",
+    "es-ES": "Heartlove"
+  },
+  "732907556": {
+    "en-US": "Magic",
+    "es-ES": "Magic"
+  },
+  "665017015": {
+    "en-US": "Memphis",
+    "es-ES": "Memphis"
+  },
+  "713897537": {
+    "en-US": "Neon",
+    "es-ES": "Neon"
+  },
+  "640309345": {
+    "en-US": "Olympus",
+    "es-ES": "Olympus"
+  },
+  "604218486": {
+    "en-US": "Road Trip",
+    "es-ES": "Road Trip"
+  },
+  "693904854": {
+    "en-US": "Rosemolding",
+    "es-ES": "Rosemolding"
+  },
+  "768304129": {
+    "en-US": "Sparkle Firework",
+    "es-ES": "Sparkle Firework"
+  },
+  "685166814": {
+    "en-US": "Tropical Plants",
+    "es-ES": "Tropical Plants"
+  },
+  "771405901": {
+    "en-US": "Unicorn",
+    "es-ES": "Unicorn"
+  },
+  "737515427": {
+    "en-US": "Y2 K",
+    "es-ES": "Y2 K"
+  },
+  "603531077": {
+    "en-US": "Addeyo01",
+    "es-ES": "Addeyo01"
+  },
+  "636864155": {
+    "en-US": "All The Good Girls01",
+    "es-ES": "All The Good Girls01"
+  },
+  "788963326": {
+    "en-US": "Always Look On01",
+    "es-ES": "Always Look On01"
+  },
+  "690320933": {
+    "en-US": "Bad Boy01",
+    "es-ES": "Bad Boy01"
+  },
+  "755928792": {
+    "en-US": "Baiana01",
+    "es-ES": "Baiana01"
+  },
+  "614656640": {
+    "en-US": "Ballet Kids01",
+    "es-ES": "Ballet Kids01"
+  },
+  "555131393": {
+    "en-US": "Bang201901",
+    "es-ES": "Bang201901"
+  },
+  "739221149": {
+    "en-US": "Beauty And ABeat01",
+    "es-ES": "Beauty And ABeat01"
+  },
+  "538499547": {
+    "en-US": "Better When01",
+    "es-ES": "Better When01"
+  },
+  "740863896": {
+    "en-US": "Bicicleta01",
+    "es-ES": "Bicicleta01"
+  },
+  "674150985": {
+    "en-US": "Birthday Party",
+    "es-ES": "Birthday Party"
+  },
+  "547762714": {
+    "en-US": "Black White Street",
+    "es-ES": "Black White Street"
+  },
+  "604001582": {
+    "en-US": "Blinding Lights01",
+    "es-ES": "Blinding Lights01"
+  },
+  "582342301": {
+    "en-US": "Born This Way Alt01",
+    "es-ES": "Born This Way Alt01"
+  },
+  "796342460": {
+    "en-US": "Boss Witch01",
+    "es-ES": "Boss Witch01"
+  },
+  "547112357": {
+    "en-US": "Boy With Luv Next01",
+    "es-ES": "Boy With Luv Next01"
+  },
+  "747512537": {
+    "en-US": "Bucolic Celebration",
+    "es-ES": "Bucolic Celebration"
+  },
+  "688176585": {
+    "en-US": "Cake By The Ocean01",
+    "es-ES": "Cake By The Ocean01"
+  },
+  "690203313": {
+    "en-US": "Candy Sky",
+    "es-ES": "Candy Sky"
+  },
+  "584146486": {
+    "en-US": "Circus01",
+    "es-ES": "Circus01"
+  },
+  "579272429": {
+    "en-US": "Cloud Love",
+    "es-ES": "Cloud Love"
+  },
+  "613855394": {
+    "en-US": "Clown Funfair",
+    "es-ES": "Clown Funfair"
+  },
+  "714076705": {
+    "en-US": "Colorful Night City",
+    "es-ES": "Colorful Night City"
+  },
+  "630130904": {
+    "en-US": "Criminal Wall",
+    "es-ES": "Criminal Wall"
+  },
+  "776339986": {
+    "en-US": "Cursed Ship Hold",
+    "es-ES": "Cursed Ship Hold"
+  },
+  "610997687": {
+    "en-US": "Cygnus Factory",
+    "es-ES": "Cygnus Factory"
+  },
+  "725138346": {
+    "en-US": "Dance Monkey01",
+    "es-ES": "Dance Monkey01"
+  },
+  "717144878": {
+    "en-US": "Dancity Roof",
+    "es-ES": "Dancity Roof"
+  },
+  "730172454": {
+    "en-US": "Despacito01",
+    "es-ES": "Despacito01"
+  },
+  "559443572": {
+    "en-US": "Dharma01",
+    "es-ES": "Dharma01"
+  },
+  "649810295": {
+    "en-US": "Disco Inferno1",
+    "es-ES": "Disco Inferno1"
+  },
+  "772720778": {
+    "en-US": "Dont Cha01",
+    "es-ES": "Dont Cha01"
+  },
+  "707062431": {
+    "en-US": "Dont Go Yet01",
+    "es-ES": "Dont Go Yet01"
+  },
+  "697848397": {
+    "en-US": "Driving Night",
+    "es-ES": "Driving Night"
+  },
+  "579066093": {
+    "en-US": "Equis01",
+    "es-ES": "Equis01"
+  },
+  "594665286": {
+    "en-US": "Flamingo Beach",
+    "es-ES": "Flamingo Beach"
+  },
+  "773046274": {
+    "en-US": "Golden Eagle Throne",
+    "es-ES": "Golden Eagle Throne"
+  },
+  "721985340": {
+    "en-US": "Good Ones01",
+    "es-ES": "Good Ones01"
+  },
+  "597456247": {
+    "en-US": "Got Me Dancing01",
+    "es-ES": "Got Me Dancing01"
+  },
+  "712136971": {
+    "en-US": "Hero City",
+    "es-ES": "Hero City"
+  },
+  "777491276": {
+    "en-US": "Hey Ya01",
+    "es-ES": "Hey Ya01"
+  },
+  "664217085": {
+    "en-US": "High Hopes01",
+    "es-ES": "High Hopes01"
+  },
+  "787201633": {
+    "en-US": "Hips01",
+    "es-ES": "Hips01"
+  },
+  "720498446": {
+    "en-US": "Hit The Road Alt01",
+    "es-ES": "Hit The Road Alt01"
+  },
+  "698929879": {
+    "en-US": "Hot NCold01",
+    "es-ES": "Hot NCold01"
+  },
+  "580967106": {
+    "en-US": "Hot Stuff01",
+    "es-ES": "Hot Stuff01"
+  },
+  "684368408": {
+    "en-US": "IKnew You Were Trouble02",
+    "es-ES": "IKnew You Were Trouble02"
+  },
+  "795047643": {
+    "en-US": "IWanna Dance01",
+    "es-ES": "IWanna Dance01"
+  },
+  "768155398": {
+    "en-US": "IWill Survive01",
+    "es-ES": "IWill Survive01"
+  },
+  "589103861": {
+    "en-US": "Jerusalema01",
+    "es-ES": "Jerusalema01"
+  },
+  "779235081": {
+    "en-US": "Kung Funk01",
+    "es-ES": "Kung Funk01"
+  },
+  "690484447": {
+    "en-US": "Last Christmas01",
+    "es-ES": "Last Christmas01"
+  },
+  "621653691": {
+    "en-US": "Lights01",
+    "es-ES": "Lights01"
+  },
+  "616002007": {
+    "en-US": "Love Is All01",
+    "es-ES": "Love Is All01"
+  },
+  "740048833": {
+    "en-US": "Love Story01",
+    "es-ES": "Love Story01"
+  },
+  "630840782": {
+    "en-US": "Ma Itu01",
+    "es-ES": "Ma Itu01"
+  },
+  "569347161": {
+    "en-US": "Maneater01",
+    "es-ES": "Maneater01"
+  },
+  "660913973": {
+    "en-US": "Montero01",
+    "es-ES": "Montero01"
+  },
+  "565974910": {
+    "en-US": "Mood01",
+    "es-ES": "Mood01"
+  },
+  "538242571": {
+    "en-US": "Mystical Stage",
+    "es-ES": "Mystical Stage"
+  },
+  "653973202": {
+    "en-US": "Naughty Girl01",
+    "es-ES": "Naughty Girl01"
+  },
+  "703834455": {
+    "en-US": "Never Gonna01",
+    "es-ES": "Never Gonna01"
+  },
+  "668979301": {
+    "en-US": "New World01",
+    "es-ES": "New World01"
+  },
+  "645833330": {
+    "en-US": "No Limit01",
+    "es-ES": "No Limit01"
+  },
+  "583782157": {
+    "en-US": "Numb01",
+    "es-ES": "Numb01"
+  },
+  "686347472": {
+    "en-US": "Obsesion01",
+    "es-ES": "Obsesion01"
+  },
+  "790922633": {
+    "en-US": "Oishii01",
+    "es-ES": "Oishii01"
+  },
+  "616380041": {
+    "en-US": "Physical01",
+    "es-ES": "Physical01"
+  },
+  "700770377": {
+    "en-US": "Positions01",
+    "es-ES": "Positions01"
+  },
+  "706778785": {
+    "en-US": "Que Tire Pa Lante01",
+    "es-ES": "Que Tire Pa Lante01"
+  },
+  "735498238": {
+    "en-US": "Rare02",
+    "es-ES": "Rare02"
+  },
+  "567032363": {
+    "en-US": "Rather Be01",
+    "es-ES": "Rather Be01"
+  },
+  "576630634": {
+    "en-US": "Rock Your Body01",
+    "es-ES": "Rock Your Body01"
+  },
+  "577279199": {
+    "en-US": "Roller Track Party",
+    "es-ES": "Roller Track Party"
+  },
+  "642558739": {
+    "en-US": "Senorita01",
+    "es-ES": "Senorita01"
+  },
+  "643619595": {
+    "en-US": "Siargo01",
+    "es-ES": "Siargo01"
+  },
+  "664204667": {
+    "en-US": "Side To01",
+    "es-ES": "Side To01"
+  },
+  "773443168": {
+    "en-US": "Sidewinder01",
+    "es-ES": "Sidewinder01"
+  },
+  "605030013": {
+    "en-US": "Soy Yo Alt01",
+    "es-ES": "Soy Yo Alt01"
+  },
+  "802294846": {
+    "en-US": "Spacetime Hotel Party",
+    "es-ES": "Spacetime Hotel Party"
+  },
+  "683384601": {
+    "en-US": "Sucker01",
+    "es-ES": "Sucker01"
+  },
+  "704623481": {
+    "en-US": "Sunny Villa",
+    "es-ES": "Sunny Villa"
+  },
+  "683703853": {
+    "en-US": "Sunroof01",
+    "es-ES": "Sunroof01"
+  },
+  "672750390": {
+    "en-US": "Sweet But Psycho01",
+    "es-ES": "Sweet But Psycho01"
+  },
+  "715713701": {
+    "en-US": "Sweet Sensation01",
+    "es-ES": "Sweet Sensation01"
+  },
+  "801391402": {
+    "en-US": "Taki Taki Alt01",
+    "es-ES": "Taki Taki Alt01"
+  },
+  "761958058": {
+    "en-US": "Tel Aviv01",
+    "es-ES": "Tel Aviv01"
+  },
+  "671702732": {
+    "en-US": "Temperature01",
+    "es-ES": "Temperature01"
+  },
+  "775492371": {
+    "en-US": "The Way IAre01",
+    "es-ES": "The Way IAre01"
+  },
+  "634477580": {
+    "en-US": "Think About Things01",
+    "es-ES": "Think About Things01"
+  },
+  "763529327": {
+    "en-US": "Tribal Dance01",
+    "es-ES": "Tribal Dance01"
+  },
+  "772434440": {
+    "en-US": "Tusa01",
+    "es-ES": "Tusa01"
+  },
+  "619683713": {
+    "en-US": "Ugly Beauty01",
+    "es-ES": "Ugly Beauty01"
+  },
+  "689219002": {
+    "en-US": "Villa Party",
+    "es-ES": "Villa Party"
+  },
+  "537260693": {
+    "en-US": "Waka Waka Alt01",
+    "es-ES": "Waka Waka Alt01"
+  },
+  "540014911": {
+    "en-US": "Wake Me Up01",
+    "es-ES": "Wake Me Up01"
+  },
+  "637939136": {
+    "en-US": "Wannabe Itzy01",
+    "es-ES": "Wannabe Itzy01"
+  },
+  "598558274": {
+    "en-US": "What Lovers Do01",
+    "es-ES": "What Lovers Do01"
+  },
+  "725668866": {
+    "en-US": "Woman Like Me01",
+    "es-ES": "Woman Like Me01"
+  },
+  "613780590": {
+    "en-US": "Xmas Factory",
+    "es-ES": "Xmas Factory"
+  },
+  "793059891": {
+    "en-US": "Yacht Party",
+    "es-ES": "Yacht Party"
+  },
+  "731222400": {
+    "en-US": "Zenit01",
+    "es-ES": "Zenit01"
+  },
+  "578580258": {
+    "en-US": "Arcade Game",
+    "es-ES": "Arcade Game"
+  },
+  "560768352": {
+    "en-US": "Arcade Game",
+    "es-ES": "Arcade Game"
+  },
+  "651063535": {
+    "en-US": "Ballet Rise",
+    "es-ES": "Ballet Rise"
+  },
+  "786906947": {
+    "en-US": "Ballet Rise",
+    "es-ES": "Ballet Rise"
+  },
+  "656747406": {
+    "en-US": "Balloon Party",
+    "es-ES": "Balloon Party"
+  },
+  "568778552": {
+    "en-US": "Balloon Party",
+    "es-ES": "Balloon Party"
+  },
+  "611192489": {
+    "en-US": "Birthday Cake",
+    "es-ES": "Birthday Cake"
+  },
+  "746149250": {
+    "en-US": "Birthday Cake",
+    "es-ES": "Birthday Cake"
+  },
+  "560412216": {
+    "en-US": "Book Explore",
+    "es-ES": "Book Explore"
+  },
+  "687101983": {
+    "en-US": "Book Explore",
+    "es-ES": "Book Explore"
+  },
+  "668609553": {
+    "en-US": "Boombox Workout",
+    "es-ES": "Boombox Workout"
+  },
+  "690907474": {
+    "en-US": "Boombox Workout",
+    "es-ES": "Boombox Workout"
+  },
+  "587352860": {
+    "en-US": "Boxing Glove",
+    "es-ES": "Boxing Glove"
+  },
+  "725142178": {
+    "en-US": "Boxing Glove",
+    "es-ES": "Boxing Glove"
+  },
+  "769160077": {
+    "en-US": "Calendar Workout",
+    "es-ES": "Calendar Workout"
+  },
+  "575416806": {
+    "en-US": "Calendar Workout",
+    "es-ES": "Calendar Workout"
+  },
+  "692588908": {
+    "en-US": "Catfish Shine",
+    "es-ES": "Catfish Shine"
+  },
+  "680763603": {
+    "en-US": "Catfish Shine",
+    "es-ES": "Catfish Shine"
+  },
+  "597237164": {
+    "en-US": "Celebration Confetti",
+    "es-ES": "Celebration Confetti"
+  },
+  "771640730": {
+    "en-US": "Celebration Confetti",
+    "es-ES": "Celebration Confetti"
+  },
+  "593978004": {
+    "en-US": "Chinese Dragon",
+    "es-ES": "Chinese Dragon"
+  },
+  "572280728": {
+    "en-US": "Chinese Dragon",
+    "es-ES": "Chinese Dragon"
+  },
+  "597953762": {
+    "en-US": "Climbingaxe Rise",
+    "es-ES": "Climbingaxe Rise"
+  },
+  "695618279": {
+    "en-US": "Climbingaxe Rise",
+    "es-ES": "Climbingaxe Rise"
+  },
+  "573674600": {
+    "en-US": "Completed Explore",
+    "es-ES": "Completed Explore"
+  },
+  "711136829": {
+    "en-US": "Completed Explore",
+    "es-ES": "Completed Explore"
+  },
+  "582250069": {
+    "en-US": "Confetti Party",
+    "es-ES": "Confetti Party"
+  },
+  "580515387": {
+    "en-US": "Confetti Party",
+    "es-ES": "Confetti Party"
+  },
+  "736650893": {
+    "en-US": "Cooperation Party",
+    "es-ES": "Cooperation Party"
+  },
+  "693405667": {
+    "en-US": "Cooperation Party",
+    "es-ES": "Cooperation Party"
+  },
+  "790100439": {
+    "en-US": "Coral Badge",
+    "es-ES": "Coral Badge"
+  },
+  "562674133": {
+    "en-US": "Coral Badge",
+    "es-ES": "Coral Badge"
+  },
+  "660396980": {
+    "en-US": "Crown Shine",
+    "es-ES": "Crown Shine"
+  },
+  "566906630": {
+    "en-US": "Crown Shine",
+    "es-ES": "Crown Shine"
+  },
+  "755801233": {
+    "en-US": "Diamond Shine",
+    "es-ES": "Diamond Shine"
+  },
+  "581739984": {
+    "en-US": "Diamond Shine",
+    "es-ES": "Diamond Shine"
+  },
+  "679475013": {
+    "en-US": "Discoball Party",
+    "es-ES": "Discoball Party"
+  },
+  "791545996": {
+    "en-US": "Discoball Party",
+    "es-ES": "Discoball Party"
+  },
+  "563004535": {
+    "en-US": "Discover Explore",
+    "es-ES": "Discover Explore"
+  },
+  "751849773": {
+    "en-US": "Discover Explore",
+    "es-ES": "Discover Explore"
+  },
+  "774372878": {
+    "en-US": "Drama Explore",
+    "es-ES": "Drama Explore"
+  },
+  "575834591": {
+    "en-US": "Drama Explore",
+    "es-ES": "Drama Explore"
+  },
+  "544790341": {
+    "en-US": "Dumbbell Workout",
+    "es-ES": "Dumbbell Workout"
+  },
+  "666972995": {
+    "en-US": "Dumbbell Workout",
+    "es-ES": "Dumbbell Workout"
+  },
+  "574947755": {
+    "en-US": "Eagle Rise",
+    "es-ES": "Eagle Rise"
+  },
+  "588516211": {
+    "en-US": "Eagle Rise",
+    "es-ES": "Eagle Rise"
+  },
+  "646566337": {
+    "en-US": "Eurovision Showdown",
+    "es-ES": "Eurovision Showdown"
+  },
+  "606340206": {
+    "en-US": "Eurovision Showdown",
+    "es-ES": "Eurovision Showdown"
+  },
+  "722354611": {
+    "en-US": "Feather Badge",
+    "es-ES": "Feather Badge"
+  },
+  "550093737": {
+    "en-US": "Feather Badge",
+    "es-ES": "Feather Badge"
+  },
+  "664438646": {
+    "en-US": "Fire Workout",
+    "es-ES": "Fire Workout"
+  },
+  "695239083": {
+    "en-US": "Fire Workout",
+    "es-ES": "Fire Workout"
+  },
+  "681905179": {
+    "en-US": "Fist Bump Showdown",
+    "es-ES": "Fist Bump Showdown"
+  },
+  "704632835": {
+    "en-US": "Fist Bump Showdown",
+    "es-ES": "Fist Bump Showdown"
+  },
+  "712382111": {
+    "en-US": "Flamingo Season",
+    "es-ES": "Flamingo Season"
+  },
+  "631308748": {
+    "en-US": "Flamingo Season",
+    "es-ES": "Flamingo Season"
+  },
+  "604037275": {
+    "en-US": "Flower Workout",
+    "es-ES": "Flower Workout"
+  },
+  "664075877": {
+    "en-US": "Flower Workout",
+    "es-ES": "Flower Workout"
+  },
+  "635086037": {
+    "en-US": "Flyingbird Rise",
+    "es-ES": "Flyingbird Rise"
+  },
+  "589356059": {
+    "en-US": "Flyingbird Rise",
+    "es-ES": "Flyingbird Rise"
+  },
+  "778756606": {
+    "en-US": "Football",
+    "es-ES": "Football"
+  },
+  "660642325": {
+    "en-US": "Football",
+    "es-ES": "Football"
+  },
+  "614749657": {
+    "en-US": "Friends Party",
+    "es-ES": "Friends Party"
+  },
+  "654809432": {
+    "en-US": "Friends Party",
+    "es-ES": "Friends Party"
+  },
+  "548374826": {
+    "en-US": "Ghost Shine",
+    "es-ES": "Ghost Shine"
+  },
+  "788000047": {
+    "en-US": "Ghost Shine",
+    "es-ES": "Ghost Shine"
+  },
+  "551622460": {
+    "en-US": "Goldbar Shine",
+    "es-ES": "Goldbar Shine"
+  },
+  "563996036": {
+    "en-US": "Goldbar Shine",
+    "es-ES": "Goldbar Shine"
+  },
+  "550100249": {
+    "en-US": "Goose Badge",
+    "es-ES": "Goose Badge"
+  },
+  "651905565": {
+    "en-US": "Goose Badge",
+    "es-ES": "Goose Badge"
+  },
+  "711086022": {
+    "en-US": "Heart Party",
+    "es-ES": "Heart Party"
+  },
+  "556266658": {
+    "en-US": "Heart Party",
+    "es-ES": "Heart Party"
+  },
+  "647672034": {
+    "en-US": "Heartbeat Workout",
+    "es-ES": "Heartbeat Workout"
+  },
+  "695176954": {
+    "en-US": "Heartbeat Workout",
+    "es-ES": "Heartbeat Workout"
+  },
+  "690969378": {
+    "en-US": "Helm Explore",
+    "es-ES": "Helm Explore"
+  },
+  "587310627": {
+    "en-US": "Helm Explore",
+    "es-ES": "Helm Explore"
+  },
+  "562984454": {
+    "en-US": "Ice Cream Summer",
+    "es-ES": "Ice Cream Summer"
+  },
+  "758266959": {
+    "en-US": "Ice Cream Summer",
+    "es-ES": "Ice Cream Summer"
+  },
+  "586699672": {
+    "en-US": "Joker Party",
+    "es-ES": "Joker Party"
+  },
+  "757403613": {
+    "en-US": "Joker Party",
+    "es-ES": "Joker Party"
+  },
+  "795163186": {
+    "en-US": "Lightning Workout",
+    "es-ES": "Lightning Workout"
+  },
+  "667605058": {
+    "en-US": "Lightning Workout",
+    "es-ES": "Lightning Workout"
+  },
+  "795896293": {
+    "en-US": "Lotus Rise",
+    "es-ES": "Lotus Rise"
+  },
+  "759832266": {
+    "en-US": "Lotus Rise",
+    "es-ES": "Lotus Rise"
+  },
+  "804165641": {
+    "en-US": "Lover Coaster",
+    "es-ES": "Lover Coaster"
+  },
+  "650942561": {
+    "en-US": "Lover Coaster",
+    "es-ES": "Lover Coaster"
+  },
+  "694179001": {
+    "en-US": "Mask Party",
+    "es-ES": "Mask Party"
+  },
+  "786872210": {
+    "en-US": "Mask Party",
+    "es-ES": "Mask Party"
+  },
+  "647509324": {
+    "en-US": "Medal Shine",
+    "es-ES": "Medal Shine"
+  },
+  "638647587": {
+    "en-US": "Medal Shine",
+    "es-ES": "Medal Shine"
+  },
+  "654519706": {
+    "en-US": "Micro Shine",
+    "es-ES": "Micro Shine"
+  },
+  "539244351": {
+    "en-US": "Micro Shine",
+    "es-ES": "Micro Shine"
+  },
+  "581921454": {
+    "en-US": "Mirror Shine",
+    "es-ES": "Mirror Shine"
+  },
+  "614300855": {
+    "en-US": "Mirror Shine",
+    "es-ES": "Mirror Shine"
+  },
+  "702094171": {
+    "en-US": "Moon Explore",
+    "es-ES": "Moon Explore"
+  },
+  "625902786": {
+    "en-US": "Moon Explore",
+    "es-ES": "Moon Explore"
+  },
+  "551195984": {
+    "en-US": "Mountain Rise",
+    "es-ES": "Mountain Rise"
+  },
+  "786535697": {
+    "en-US": "Mountain Rise",
+    "es-ES": "Mountain Rise"
+  },
+  "763353596": {
+    "en-US": "Music Disc",
+    "es-ES": "Music Disc"
+  },
+  "577077639": {
+    "en-US": "Music Disc",
+    "es-ES": "Music Disc"
+  },
+  "726993778": {
+    "en-US": "Music Explore",
+    "es-ES": "Music Explore"
+  },
+  "558384594": {
+    "en-US": "Music Explore",
+    "es-ES": "Music Explore"
+  },
+  "732177333": {
+    "en-US": "Music Player",
+    "es-ES": "Music Player"
+  },
+  "797368125": {
+    "en-US": "Music Player",
+    "es-ES": "Music Player"
+  },
+  "705293953": {
+    "en-US": "Nightswan Shine",
+    "es-ES": "Nightswan Shine"
+  },
+  "719845718": {
+    "en-US": "Nightswan Shine",
+    "es-ES": "Nightswan Shine"
+  },
+  "782596710": {
+    "en-US": "Owl Rise",
+    "es-ES": "Owl Rise"
+  },
+  "687109598": {
+    "en-US": "Owl Rise",
+    "es-ES": "Owl Rise"
+  },
+  "699546934": {
+    "en-US": "Paint Spray",
+    "es-ES": "Paint Spray"
+  },
+  "687146473": {
+    "en-US": "Paint Spray",
+    "es-ES": "Paint Spray"
+  },
+  "718002719": {
+    "en-US": "Pandapaw Rise",
+    "es-ES": "Pandapaw Rise"
+  },
+  "625629194": {
+    "en-US": "Pandapaw Rise",
+    "es-ES": "Pandapaw Rise"
+  },
+  "648304409": {
+    "en-US": "Phone Booth",
+    "es-ES": "Phone Booth"
+  },
+  "791298908": {
+    "en-US": "Phone Booth",
+    "es-ES": "Phone Booth"
+  },
+  "790055191": {
+    "en-US": "Planet Explore",
+    "es-ES": "Planet Explore"
+  },
+  "662044050": {
+    "en-US": "Planet Explore",
+    "es-ES": "Planet Explore"
+  },
+  "737541233": {
+    "en-US": "Poker Card",
+    "es-ES": "Poker Card"
+  },
+  "573998667": {
+    "en-US": "Poker Card",
+    "es-ES": "Poker Card"
+  },
+  "716673122": {
+    "en-US": "Premium VIP",
+    "es-ES": "Premium VIP"
+  },
+  "639105519": {
+    "en-US": "Premium VIP",
+    "es-ES": "Premium VIP"
+  },
+  "540891222": {
+    "en-US": "Prince Frog",
+    "es-ES": "Prince Frog"
+  },
+  "627539378": {
+    "en-US": "Prince Frog",
+    "es-ES": "Prince Frog"
+  },
+  "689167225": {
+    "en-US": "Recommended Explore",
+    "es-ES": "Recommended Explore"
+  },
+  "737300107": {
+    "en-US": "Recommended Explore",
+    "es-ES": "Recommended Explore"
+  },
+  "797021707": {
+    "en-US": "Rocket Explore",
+    "es-ES": "Rocket Explore"
+  },
+  "667692846": {
+    "en-US": "Rocket Explore",
+    "es-ES": "Rocket Explore"
+  },
+  "788299963": {
+    "en-US": "Roller Skate",
+    "es-ES": "Roller Skate"
+  },
+  "773572625": {
+    "en-US": "Roller Skate",
+    "es-ES": "Roller Skate"
+  },
+  "768956662": {
+    "en-US": "Rose Shine",
+    "es-ES": "Rose Shine"
+  },
+  "747948680": {
+    "en-US": "Rose Shine",
+    "es-ES": "Rose Shine"
+  },
+  "546194478": {
+    "en-US": "Santa Claus Party",
+    "es-ES": "Santa Claus Party"
+  },
+  "773463842": {
+    "en-US": "Santa Claus Party",
+    "es-ES": "Santa Claus Party"
+  },
+  "717953834": {
+    "en-US": "Shootingstar Rise",
+    "es-ES": "Shootingstar Rise"
+  },
+  "560594838": {
+    "en-US": "Shootingstar Rise",
+    "es-ES": "Shootingstar Rise"
+  },
+  "563214712": {
+    "en-US": "Shoppingbag Shine",
+    "es-ES": "Shoppingbag Shine"
+  },
+  "690164111": {
+    "en-US": "Shoppingbag Shine",
+    "es-ES": "Shoppingbag Shine"
+  },
+  "630242057": {
+    "en-US": "Sneakers Workout",
+    "es-ES": "Sneakers Workout"
+  },
+  "571292965": {
+    "en-US": "Sneakers Workout",
+    "es-ES": "Sneakers Workout"
+  },
+  "710132196": {
+    "en-US": "Spotlight Shine",
+    "es-ES": "Spotlight Shine"
+  },
+  "712328329": {
+    "en-US": "Spotlight Shine",
+    "es-ES": "Spotlight Shine"
+  },
+  "757703962": {
+    "en-US": "Star Rise",
+    "es-ES": "Star Rise"
+  },
+  "734730219": {
+    "en-US": "Star Rise",
+    "es-ES": "Star Rise"
+  },
+  "692645597": {
+    "en-US": "Strongarm Workout",
+    "es-ES": "Strongarm Workout"
+  },
+  "658484325": {
+    "en-US": "Strongarm Workout",
+    "es-ES": "Strongarm Workout"
+  },
+  "740833764": {
+    "en-US": "Sun Explore",
+    "es-ES": "Sun Explore"
+  },
+  "562069759": {
+    "en-US": "Sun Explore",
+    "es-ES": "Sun Explore"
+  },
+  "764906866": {
+    "en-US": "Swan Party",
+    "es-ES": "Swan Party"
+  },
+  "803434477": {
+    "en-US": "Swan Party",
+    "es-ES": "Swan Party"
+  },
+  "789264296": {
+    "en-US": "Telescope Explore",
+    "es-ES": "Telescope Explore"
+  },
+  "586482150": {
+    "en-US": "Telescope Explore",
+    "es-ES": "Telescope Explore"
+  },
+  "596614926": {
+    "en-US": "Traveler Feather",
+    "es-ES": "Traveler Feather"
+  },
+  "647942013": {
+    "en-US": "Traveler Feather",
+    "es-ES": "Traveler Feather"
+  },
+  "731089285": {
+    "en-US": "Tree Rise",
+    "es-ES": "Tree Rise"
+  },
+  "747011903": {
+    "en-US": "Tree Rise",
+    "es-ES": "Tree Rise"
+  },
+  "574251209": {
+    "en-US": "Trophy Shine",
+    "es-ES": "Trophy Shine"
+  },
+  "646662972": {
+    "en-US": "Trophy Shine",
+    "es-ES": "Trophy Shine"
+  },
+  "645317093": {
+    "en-US": "Unicorn Party",
+    "es-ES": "Unicorn Party"
+  },
+  "686247424": {
+    "en-US": "Unicorn Party",
+    "es-ES": "Unicorn Party"
+  },
+  "546299165": {
+    "en-US": "Wanderlust Explore",
+    "es-ES": "Wanderlust Explore"
+  },
+  "568276886": {
+    "en-US": "Wanderlust Explore",
+    "es-ES": "Wanderlust Explore"
+  },
+  "615651016": {
+    "en-US": "Whistle Workout",
+    "es-ES": "Whistle Workout"
+  },
+  "686041118": {
+    "en-US": "Whistle Workout",
+    "es-ES": "Whistle Workout"
+  },
+  "612289824": {
+    "en-US": "Abandonned City",
+    "es-ES": "Abandonned City"
+  },
+  "657687110": {
+    "en-US": "Alchemy",
+    "es-ES": "Alchemy"
+  },
+  "542456172": {
+    "en-US": "Angel",
+    "es-ES": "Angel"
+  },
+  "728315711": {
+    "en-US": "Aphrodite Shell",
+    "es-ES": "Aphrodite Shell"
+  },
+  "574017760": {
+    "en-US": "Autumn",
+    "es-ES": "Autumn"
+  },
+  "657212465": {
+    "en-US": "BBFForever",
+    "es-ES": "BBFForever"
+  },
+  "784388050": {
+    "en-US": "Ballet",
+    "es-ES": "Ballet"
+  },
+  "696751263": {
+    "en-US": "Balloon",
+    "es-ES": "Balloon"
+  },
+  "731282187": {
+    "en-US": "Beach Bar",
+    "es-ES": "Beach Bar"
+  },
+  "633200662": {
+    "en-US": "Birthday",
+    "es-ES": "Birthday"
+  },
+  "627535777": {
+    "en-US": "Blooming Love",
+    "es-ES": "Blooming Love"
+  },
+  "659001197": {
+    "en-US": "Butterfly",
+    "es-ES": "Butterfly"
+  },
+  "785404660": {
+    "en-US": "Chatting",
+    "es-ES": "Chatting"
+  },
+  "743739123": {
+    "en-US": "Chocolate",
+    "es-ES": "Chocolate"
+  },
+  "726344297": {
+    "en-US": "Comics",
+    "es-ES": "Comics"
+  },
+  "585087035": {
+    "en-US": "Contemporary Art",
+    "es-ES": "Contemporary Art"
+  },
+  "538160194": {
+    "en-US": "Coral",
+    "es-ES": "Coral"
+  },
+  "585548701": {
+    "en-US": "Cursed Ship",
+    "es-ES": "Cursed Ship"
+  },
+  "742197412": {
+    "en-US": "Cute Star",
+    "es-ES": "Cute Star"
+  },
+  "691679080": {
+    "en-US": "Cybercity",
+    "es-ES": "Cybercity"
+  },
+  "707910990": {
+    "en-US": "Desert Canyon",
+    "es-ES": "Desert Canyon"
+  },
+  "727314463": {
+    "en-US": "Devices",
+    "es-ES": "Devices"
+  },
+  "560611931": {
+    "en-US": "Disco Balls",
+    "es-ES": "Disco Balls"
+  },
+  "590154770": {
+    "en-US": "Donut",
+    "es-ES": "Donut"
+  },
+  "581175828": {
+    "en-US": "Eurovision Atom",
+    "es-ES": "Eurovision Atom"
+  },
+  "538135947": {
+    "en-US": "Eurovision Gold Victory",
+    "es-ES": "Eurovision Gold Victory"
+  },
+  "750160032": {
+    "en-US": "Eurovision Hearts",
+    "es-ES": "Eurovision Hearts"
+  },
+  "772558810": {
+    "en-US": "Faded Love",
+    "es-ES": "Faded Love"
+  },
+  "548078442": {
+    "en-US": "Father And Son",
+    "es-ES": "Father And Son"
+  },
+  "797725172": {
+    "en-US": "Feather",
+    "es-ES": "Feather"
+  },
+  "723767781": {
+    "en-US": "Fire",
+    "es-ES": "Fire"
+  },
+  "650235883": {
+    "en-US": "Firework",
+    "es-ES": "Firework"
+  },
+  "563568302": {
+    "en-US": "Flamingo Party",
+    "es-ES": "Flamingo Party"
+  },
+  "718896030": {
+    "en-US": "Floral Tower",
+    "es-ES": "Floral Tower"
+  },
+  "596646668": {
+    "en-US": "Fruit",
+    "es-ES": "Fruit"
+  },
+  "570233530": {
+    "en-US": "Gold",
+    "es-ES": "Gold"
+  },
+  "690991766": {
+    "en-US": "Golden Eagle",
+    "es-ES": "Golden Eagle"
+  },
+  "637169147": {
+    "en-US": "Green Ruins",
+    "es-ES": "Green Ruins"
+  },
+  "636167736": {
+    "en-US": "Haunted",
+    "es-ES": "Haunted"
+  },
+  "539867283": {
+    "en-US": "Heart",
+    "es-ES": "Heart"
+  },
+  "646283635": {
+    "en-US": "Heartwarming",
+    "es-ES": "Heartwarming"
+  },
+  "672290979": {
+    "en-US": "Idyllic Neon",
+    "es-ES": "Idyllic Neon"
+  },
+  "804148592": {
+    "en-US": "Industrial Pipes",
+    "es-ES": "Industrial Pipes"
+  },
+  "711638681": {
+    "en-US": "Jellyfish",
+    "es-ES": "Jellyfish"
+  },
+  "662959860": {
+    "en-US": "Jungle",
+    "es-ES": "Jungle"
+  },
+  "779467047": {
+    "en-US": "Kawaii Bubble Tea",
+    "es-ES": "Kawaii Bubble Tea"
+  },
+  "677132866": {
+    "en-US": "Kawaii Plush",
+    "es-ES": "Kawaii Plush"
+  },
+  "782530795": {
+    "en-US": "Kraken",
+    "es-ES": "Kraken"
+  },
+  "695043310": {
+    "en-US": "Ladybug",
+    "es-ES": "Ladybug"
+  },
+  "562924240": {
+    "en-US": "Lanterns",
+    "es-ES": "Lanterns"
+  },
+  "728711204": {
+    "en-US": "Light",
+    "es-ES": "Light"
+  },
+  "724382246": {
+    "en-US": "Lightning",
+    "es-ES": "Lightning"
+  },
+  "619728036": {
+    "en-US": "Lilypad",
+    "es-ES": "Lilypad"
+  },
+  "723377406": {
+    "en-US": "Lucha Libre",
+    "es-ES": "Lucha Libre"
+  },
+  "754774177": {
+    "en-US": "Magic Smoke",
+    "es-ES": "Magic Smoke"
+  },
+  "758845227": {
+    "en-US": "Magic Unicorn",
+    "es-ES": "Magic Unicorn"
+  },
+  "690830962": {
+    "en-US": "Money",
+    "es-ES": "Money"
+  },
+  "695175521": {
+    "en-US": "Mountain Of Gold",
+    "es-ES": "Mountain Of Gold"
+  },
+  "597576216": {
+    "en-US": "Music",
+    "es-ES": "Music"
+  },
+  "617567720": {
+    "en-US": "Music Disc",
+    "es-ES": "Music Disc"
+  },
+  "638203179": {
+    "en-US": "Neon",
+    "es-ES": "Neon"
+  },
+  "617196047": {
+    "en-US": "Night Buildings",
+    "es-ES": "Night Buildings"
+  },
+  "587483464": {
+    "en-US": "Nostalgia Party",
+    "es-ES": "Nostalgia Party"
+  },
+  "703491078": {
+    "en-US": "Observatory",
+    "es-ES": "Observatory"
+  },
+  "703616204": {
+    "en-US": "Olympus Mount",
+    "es-ES": "Olympus Mount"
+  },
+  "679472172": {
+    "en-US": "Origami",
+    "es-ES": "Origami"
+  },
+  "804904173": {
+    "en-US": "Peace",
+    "es-ES": "Peace"
+  },
+  "684543600": {
+    "en-US": "Pirate",
+    "es-ES": "Pirate"
+  },
+  "742280926": {
+    "en-US": "Pixels",
+    "es-ES": "Pixels"
+  },
+  "665658819": {
+    "en-US": "Pizza",
+    "es-ES": "Pizza"
+  },
+  "545170166": {
+    "en-US": "Post Apo Totem",
+    "es-ES": "Post Apo Totem"
+  },
+  "664588824": {
+    "en-US": "Red Rose",
+    "es-ES": "Red Rose"
+  },
+  "616687533": {
+    "en-US": "Roller Track",
+    "es-ES": "Roller Track"
+  },
+  "803856853": {
+    "en-US": "Romance Ride",
+    "es-ES": "Romance Ride"
+  },
+  "801930749": {
+    "en-US": "Sakura",
+    "es-ES": "Sakura"
+  },
+  "542626553": {
+    "en-US": "Sea Shell",
+    "es-ES": "Sea Shell"
+  },
+  "722748374": {
+    "en-US": "Shiny Stickers",
+    "es-ES": "Shiny Stickers"
+  },
+  "716767873": {
+    "en-US": "Sketchy Monsters",
+    "es-ES": "Sketchy Monsters"
+  },
+  "596098749": {
+    "en-US": "Snake",
+    "es-ES": "Snake"
+  },
+  "641132047": {
+    "en-US": "Snowmen",
+    "es-ES": "Snowmen"
+  },
+  "556130486": {
+    "en-US": "Space",
+    "es-ES": "Space"
+  },
+  "612909924": {
+    "en-US": "Speakers",
+    "es-ES": "Speakers"
+  },
+  "607067514": {
+    "en-US": "Spooky Club",
+    "es-ES": "Spooky Club"
+  },
+  "624993009": {
+    "en-US": "Sport",
+    "es-ES": "Sport"
+  },
+  "538213625": {
+    "en-US": "Steampunk",
+    "es-ES": "Steampunk"
+  },
+  "759286221": {
+    "en-US": "Street Art",
+    "es-ES": "Street Art"
+  },
+  "756965534": {
+    "en-US": "Summer Synthwave",
+    "es-ES": "Summer Synthwave"
+  },
+  "713792594": {
+    "en-US": "Swim Float",
+    "es-ES": "Swim Float"
+  },
+  "639966490": {
+    "en-US": "The Vases",
+    "es-ES": "The Vases"
+  },
+  "638382731": {
+    "en-US": "Under Spotlights",
+    "es-ES": "Under Spotlights"
+  },
+  "549106799": {
+    "en-US": "Veil Flower",
+    "es-ES": "Veil Flower"
+  },
+  "771815372": {
+    "en-US": "Watermelon",
+    "es-ES": "Watermelon"
+  },
+  "549067556": {
+    "en-US": "Witchcraft",
+    "es-ES": "Witchcraft"
+  },
+  "904023": {
+    "en-US": "Just Dance 2023",
+    "es-ES": "Just Dance 2023"
+  },
+  "914023": {
+    "en-US": "73 locally available songs",
+    "es-ES": "73 canciones disponibles"
+  },
+  "904024": {
+    "en-US": "Just Dance 2024",
+    "es-ES": "Just Dance 2024"
+  },
+  "914024": {
+    "en-US": "68 locally available songs",
+    "es-ES": "68 canciones disponibles"
+  },
+  "904025": {
+    "en-US": "Just Dance 2025",
+    "es-ES": "Just Dance 2025"
+  },
+  "914025": {
+    "en-US": "52 locally available songs",
+    "es-ES": "52 canciones disponibles"
+  },
+  "905000": {
+    "en-US": "Just Dance",
+    "es-ES": "Just Dance",
+    "pt-BR": "Just Dance",
+    "fr-FR": "Just Dance"
+  },
+  "915000": {
+    "en-US": "31 songs",
+    "es-ES": "31 canciones",
+    "pt-BR": "31 músicas",
+    "fr-FR": "31 chansons"
+  },
+  "905001": {
+    "en-US": "Just Dance 2",
+    "es-ES": "Just Dance 2",
+    "pt-BR": "Just Dance 2",
+    "fr-FR": "Just Dance 2"
+  },
+  "915001": {
+    "en-US": "84 songs",
+    "es-ES": "84 canciones",
+    "pt-BR": "84 músicas",
+    "fr-FR": "84 chansons"
+  },
+  "905002": {
+    "en-US": "Just Dance 3",
+    "es-ES": "Just Dance 3",
+    "pt-BR": "Just Dance 3",
+    "fr-FR": "Just Dance 3"
+  },
+  "915002": {
+    "en-US": "70 songs",
+    "es-ES": "70 canciones",
+    "pt-BR": "70 músicas",
+    "fr-FR": "70 chansons"
+  },
+  "905003": {
+    "en-US": "Just Dance 4",
+    "es-ES": "Just Dance 4",
+    "pt-BR": "Just Dance 4",
+    "fr-FR": "Just Dance 4"
+  },
+  "915003": {
+    "en-US": "75 songs",
+    "es-ES": "75 canciones",
+    "pt-BR": "75 músicas",
+    "fr-FR": "75 chansons"
+  },
+  "905004": {
+    "en-US": "Just Dance: Michael Jackson",
+    "es-ES": "Just Dance: Michael Jackson",
+    "pt-BR": "Just Dance: Michael Jackson",
+    "fr-FR": "Just Dance: Michael Jackson"
+  },
+  "915004": {
+    "en-US": "14 songs",
+    "es-ES": "14 canciones",
+    "pt-BR": "14 músicas",
+    "fr-FR": "14 chansons"
+  },
+  "905005": {
+    "en-US": "Just Dance Kids",
+    "es-ES": "Just Dance Kids",
+    "pt-BR": "Just Dance Kids",
+    "fr-FR": "Just Dance Kids"
+  },
+  "915005": {
+    "en-US": "23 songs",
+    "es-ES": "23 canciones",
+    "pt-BR": "23 músicas",
+    "fr-FR": "23 chansons"
+  },
+  "905006": {
+    "en-US": "Just Dance Disney Party",
+    "es-ES": "Just Dance Disney Party",
+    "pt-BR": "Just Dance Disney Party",
+    "fr-FR": "Just Dance Disney Party"
+  },
+  "915006": {
+    "en-US": "3 songs",
+    "es-ES": "3 canciones",
+    "pt-BR": "3 músicas",
+    "fr-FR": "3 chansons"
+  },
+  "905007": {
+    "en-US": "Just Dance 2014",
+    "es-ES": "Just Dance 2014",
+    "pt-BR": "Just Dance 2014",
+    "fr-FR": "Just Dance 2014"
+  },
+  "915007": {
+    "en-US": "117 songs",
+    "es-ES": "117 canciones",
+    "pt-BR": "117 músicas",
+    "fr-FR": "117 chansons"
+  },
+  "905008": {
+    "en-US": "Just Dance 2015",
+    "es-ES": "Just Dance 2015",
+    "pt-BR": "Just Dance 2015",
+    "fr-FR": "Just Dance 2015"
+  },
+  "915008": {
+    "en-US": "67 songs",
+    "es-ES": "67 canciones",
+    "pt-BR": "67 músicas",
+    "fr-FR": "67 chansons"
+  },
+  "905009": {
+    "en-US": "Just Dance 2016",
+    "es-ES": "Just Dance 2016",
+    "pt-BR": "Just Dance 2016",
+    "fr-FR": "Just Dance 2016"
+  },
+  "915009": {
+    "en-US": "76 songs",
+    "es-ES": "76 canciones",
+    "pt-BR": "76 músicas",
+    "fr-FR": "76 chansons"
+  },
+  "905010": {
+    "en-US": "Just Dance 2017",
+    "es-ES": "Just Dance 2017",
+    "pt-BR": "Just Dance 2017",
+    "fr-FR": "Just Dance 2017"
+  },
+  "915010": {
+    "en-US": "102 songs",
+    "es-ES": "102 canciones",
+    "pt-BR": "102 músicas",
+    "fr-FR": "102 chansons"
+  },
+  "905011": {
+    "en-US": "Just Dance 2018",
+    "es-ES": "Just Dance 2018",
+    "pt-BR": "Just Dance 2018",
+    "fr-FR": "Just Dance 2018"
+  },
+  "915011": {
+    "en-US": "76 songs",
+    "es-ES": "76 canciones",
+    "pt-BR": "76 músicas",
+    "fr-FR": "76 chansons"
+  },
+  "905012": {
+    "en-US": "Just Dance 2019",
+    "es-ES": "Just Dance 2019",
+    "pt-BR": "Just Dance 2019",
+    "fr-FR": "Just Dance 2019"
+  },
+  "915012": {
+    "en-US": "79 songs",
+    "es-ES": "79 canciones",
+    "pt-BR": "79 músicas",
+    "fr-FR": "79 chansons"
+  },
+  "905013": {
+    "en-US": "Just Dance 2020",
+    "es-ES": "Just Dance 2020",
+    "pt-BR": "Just Dance 2020",
+    "fr-FR": "Just Dance 2020"
+  },
+  "915013": {
+    "en-US": "100 songs",
+    "es-ES": "100 canciones",
+    "pt-BR": "100 músicas",
+    "fr-FR": "100 chansons"
+  },
+  "905014": {
+    "en-US": "Just Dance 2021",
+    "es-ES": "Just Dance 2021",
+    "pt-BR": "Just Dance 2021",
+    "fr-FR": "Just Dance 2021"
+  },
+  "915014": {
+    "en-US": "83 songs",
+    "es-ES": "83 canciones",
+    "pt-BR": "83 músicas",
+    "fr-FR": "83 chansons"
+  },
+  "905015": {
+    "en-US": "Just Dance 2022",
+    "es-ES": "Just Dance 2022",
+    "pt-BR": "Just Dance 2022",
+    "fr-FR": "Just Dance 2022"
+  },
+  "915015": {
+    "en-US": "64 songs",
+    "es-ES": "64 canciones",
+    "pt-BR": "64 músicas",
+    "fr-FR": "64 chansons"
+  },
+  "905016": {
+    "en-US": "Just Dance 2023",
+    "es-ES": "Just Dance 2023",
+    "pt-BR": "Just Dance 2023",
+    "fr-FR": "Just Dance 2023"
+  },
+  "915016": {
+    "en-US": "76 songs",
+    "es-ES": "76 canciones",
+    "pt-BR": "76 músicas",
+    "fr-FR": "76 chansons"
+  },
+  "905017": {
+    "en-US": "Just Dance 2024",
+    "es-ES": "Just Dance 2024",
+    "pt-BR": "Just Dance 2024",
+    "fr-FR": "Just Dance 2024"
+  },
+  "915017": {
+    "en-US": "70 songs",
+    "es-ES": "70 canciones",
+    "pt-BR": "70 músicas",
+    "fr-FR": "70 chansons"
+  },
+  "905018": {
+    "en-US": "Just Dance 2025",
+    "es-ES": "Just Dance 2025",
+    "pt-BR": "Just Dance 2025",
+    "fr-FR": "Just Dance 2025"
+  },
+  "915018": {
+    "en-US": "64 songs",
+    "es-ES": "64 canciones",
+    "pt-BR": "64 músicas",
+    "fr-FR": "64 chansons"
+  },
+  "905019": {
+    "en-US": "Just Dance 2026",
+    "es-ES": "Just Dance 2026",
+    "pt-BR": "Just Dance 2026",
+    "fr-FR": "Just Dance 2026"
+  },
+  "915019": {
+    "en-US": "60 songs",
+    "es-ES": "60 canciones",
+    "pt-BR": "60 músicas",
+    "fr-FR": "60 chansons"
+  },
+  "905020": {
+    "en-US": "Just Dance 2027",
+    "es-ES": "Just Dance 2027",
+    "pt-BR": "Just Dance 2027",
+    "fr-FR": "Just Dance 2027"
+  },
+  "915020": {
+    "en-US": "39 songs",
+    "es-ES": "39 canciones",
+    "pt-BR": "39 músicas",
+    "fr-FR": "39 chansons"
+  },
+  "905021": {
+    "en-US": "Just Dance Japan",
+    "es-ES": "Just Dance Japan",
+    "pt-BR": "Just Dance Japan",
+    "fr-FR": "Just Dance Japan"
+  },
+  "915021": {
+    "en-US": "8 songs",
+    "es-ES": "8 canciones",
+    "pt-BR": "8 músicas",
+    "fr-FR": "8 chansons"
+  },
+  "905022": {
+    "en-US": "Just Dance China",
+    "es-ES": "Just Dance China",
+    "pt-BR": "Just Dance China",
+    "fr-FR": "Just Dance China"
+  },
+  "915022": {
+    "en-US": "11 songs",
+    "es-ES": "11 canciones",
+    "pt-BR": "11 músicas",
+    "fr-FR": "11 chansons"
+  },
+  "905023": {
+    "en-US": "ABBA: You Can Dance",
+    "es-ES": "ABBA: You Can Dance",
+    "pt-BR": "ABBA: You Can Dance",
+    "fr-FR": "ABBA: You Can Dance"
+  },
+  "915023": {
+    "en-US": "22 songs",
+    "es-ES": "22 canciones",
+    "pt-BR": "22 músicas",
+    "fr-FR": "22 chansons"
+  },
+  "905024": {
+    "en-US": "Otras versiones",
+    "es-ES": "Otras versiones",
+    "pt-BR": "Otras versiones",
+    "fr-FR": "Otras versiones"
+  },
+  "915024": {
+    "en-US": "14 songs",
+    "es-ES": "14 canciones",
+    "pt-BR": "14 músicas",
+    "fr-FR": "14 chansons"
+  },
+  "763253063": {
+    "en-US": "Big Bad Frog Chuck Ribbit",
+    "es-ES": "Big Bad Frog Chuck Ribbit"
+  },
+  "739429526": {
+    "en-US": "Brandy Starz ULC",
+    "es-ES": "Brandy Starz ULC"
+  },
+  "729543858": {
+    "en-US": "Cant Tame Her Clementine",
+    "es-ES": "Cant Tame Her Clementine"
+  },
+  "629666179": {
+    "en-US": "Dinosaur",
+    "es-ES": "Dinosaur"
+  },
+  "761975743": {
+    "en-US": "Dr Gigavolt",
+    "es-ES": "Dr Gigavolt"
+  },
+  "731288752": {
+    "en-US": "Gigavolt",
+    "es-ES": "Gigavolt"
+  },
+  "610530905": {
+    "en-US": "Gigavolt Thinking",
+    "es-ES": "Gigavolt Thinking"
+  },
+  "641743923": {
+    "en-US": "Give Me Everything Mr Danzflow",
+    "es-ES": "Give Me Everything Mr Danzflow"
+  },
+  "574814361": {
+    "en-US": "Hot To Go Captain Thalie",
+    "es-ES": "Hot To Go Captain Thalie"
+  },
+  "627479388": {
+    "en-US": "Julia",
+    "es-ES": "Julia"
+  },
+  "607205841": {
+    "en-US": "Lyra",
+    "es-ES": "Lyra"
+  },
+  "536876330": {
+    "en-US": "Mamma Mia Coach",
+    "es-ES": "Mamma Mia Coach"
+  },
+  "625619421": {
+    "en-US": "Mirage",
+    "es-ES": "Mirage"
+  },
+  "597319719": {
+    "en-US": "Phea Nox",
+    "es-ES": "Phea Nox"
+  },
+  "749434338": {
+    "en-US": "Professor",
+    "es-ES": "Professor"
+  },
+  "667996313": {
+    "en-US": "Quirky Professor",
+    "es-ES": "Quirky Professor"
+  },
+  "609428473": {
+    "en-US": "Sally",
+    "es-ES": "Sally"
+  },
+  "577587420": {
+    "en-US": "Stronger DSBrandy Starz",
+    "es-ES": "Stronger DSBrandy Starz"
+  },
+  "686281296": {
+    "en-US": "Up Town Girl Ricky Rizzo",
+    "es-ES": "Up Town Girl Ricky Rizzo"
+  },
+  "699599982": {
+    "en-US": "Wannabe2027 Lively Star",
+    "es-ES": "Wannabe2027 Lively Star"
+  },
+  "652179594": {
+    "en-US": "70s Disco Fever",
+    "es-ES": "70s Disco Fever"
+  },
+  "576945350": {
+    "en-US": "Giga Think",
+    "es-ES": "Giga Think"
+  },
+  "572513947": {
+    "en-US": "High Note",
+    "es-ES": "High Note"
+  },
+  "905074445": {
+    "en-US": "JD4 Custom",
+    "es-ES": "JD4 (personalizado)"
+  },
+  "905298573": {
+    "en-US": "JD 2014-2016 Custom",
+    "es-ES": "JD 2014-2016 (personalizado)"
+  }
+}

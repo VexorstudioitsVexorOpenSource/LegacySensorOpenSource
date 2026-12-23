@@ -1,0 +1,77 @@
+MammaMiaCoach.png
+size:3552,3552
+filter:Linear,Linear
+body
+bounds:1,1955,3550,1596
+
+MammaMiaCoach_Base.png
+size:2201,2201
+filter:Linear,Linear
+Base/arm_L
+bounds:1184,1067,280,1133
+Base/arm_R
+bounds:1,80,298,657
+rotate:90
+Base/belly
+bounds:1466,1020,541,676
+rotate:90
+Base/earing_L
+bounds:2122,2040,55,160
+Base/earing_R
+bounds:1,23,160,55
+Base/face
+bounds:660,135,294,380
+Base/flower_red
+bounds:1911,48,162,147
+Base/flower_yellow
+bounds:1946,197,166,164
+Base/forearm_R
+bounds:1184,568,497,277
+rotate:90
+Base/fx_glow
+bounds:572,443,72,72
+Base/fx_star
+bounds:956,85,95,95
+Base/hair back_L
+bounds:1371,5,174,193
+rotate:90
+Base/hair back_R
+bounds:1566,34,242,194
+rotate:90
+Base/hair front_L
+bounds:1184,220,346,208
+rotate:90
+Base/hair front_R
+bounds:1745,315,199,278
+Base/hair mid_L
+bounds:1394,181,385,170
+rotate:90
+Base/hair mid_R
+bounds:1946,363,210,249
+Base/hand _R
+bounds:1566,278,177,315
+Base/hand_L
+bounds:956,182,226,333
+Base/leg_L
+bounds:572,517,1683,610
+rotate:90
+Base/leg_R
+bounds:1,380,569,1820
+Base/neck
+bounds:1184,1,185,217
+Base/neckless_L
+bounds:830,1,132,80
+rotate:90
+Base/neckless_R
+bounds:1762,42,271,147
+rotate:90
+Base/shoes_L
+bounds:1826,614,404,350
+rotate:90
+Base/shoes_R
+bounds:1463,595,361,423
+Base/thumb_L
+bounds:660,50,83,168
+rotate:90
+Base/torso
+bounds:1466,1563,654,637

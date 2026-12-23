@@ -1,0 +1,418 @@
+{
+  "RewardOfflineDatabases": {
+    "<Avatars>k__BackingField": [
+      {
+        "_id": "19a5243f-ad90-4de0-b2be-8b7afedf9150",
+        "_nameLocId": 2471,
+        "_rarity": 0,
+        "_avatarSpineId": "PhysicalBrezziana",
+        "_skinId": "Base",
+        "_fullSpriteAddress": "Assets/Data/Spine/Avatars/PhysicalBrezziana/StaticTextures/PhysicalBrezziana_Base_Full.png",
+        "_dancerCardSpriteAddress": "Assets/Data/Spine/Avatars/PhysicalBrezziana/StaticTextures/PhysicalBrezziana_Base_DancerCard.png",
+        "_portraitSpriteAddress": "Assets/Data/Spine/Avatars/PhysicalBrezziana/StaticTextures/PhysicalBrezziana_Base_Portrait.png",
+        "_squareSpriteAddress": "Assets/Data/Spine/Avatars/PhysicalBrezziana/StaticTextures/PhysicalBrezziana_Base_Square.png",
+        "_hudSpriteAddress": "Assets/Data/Spine/Avatars/PhysicalBrezziana/StaticTextures/PhysicalBrezziana_Base_Hud.png",
+        "_bannerSpriteAddress": "Assets/Data/Spine/Avatars/PhysicalBrezziana/StaticTextures/PhysicalBrezziana_Base_Banner.png",
+        "_cursorSpriteAddress": "Assets/Data/Spine/Avatars/PhysicalBrezziana/StaticTextures/PhysicalBrezziana_Base_Cursor.png"
+      },
+      {
+        "_id": "ed30ee28-460b-4dbb-82e0-a998f4bbecc9",
+        "_nameLocId": 2489,
+        "_rarity": 0,
+        "_avatarSpineId": "LocketOutJackRose",
+        "_skinId": "Base",
+        "_fullSpriteAddress": "Assets/Data/Spine/Avatars/LocketOutJackRose/StaticTextures/LocketOutJackRose_Base_Full.png",
+        "_dancerCardSpriteAddress": "Assets/Data/Spine/Avatars/LocketOutJackRose/StaticTextures/LocketOutJackRose_Base_DancerCard.png",
+        "_portraitSpriteAddress": "Assets/Data/Spine/Avatars/LocketOutJackRose/StaticTextures/LocketOutJackRose_Base_Portrait.png",
+        "_squareSpriteAddress": "Assets/Data/Spine/Avatars/LocketOutJackRose/StaticTextures/LocketOutJackRose_Base_Square.png",
+        "_hudSpriteAddress": "Assets/Data/Spine/Avatars/LocketOutJackRose/StaticTextures/LocketOutJackRose_Base_Hud.png",
+        "_bannerSpriteAddress": "Assets/Data/Spine/Avatars/LocketOutJackRose/StaticTextures/LocketOutJackRose_Base_Banner.png",
+        "_cursorSpriteAddress": "Assets/Data/Spine/Avatars/LocketOutJackRose/StaticTextures/LocketOutJackRose_Base_Cursor.png"
+      },
+      {
+        "_id": "51fd3132-33dc-4471-992d-9ded157e380d",
+        "_nameLocId": 2483,
+        "_rarity": 0,
+        "_avatarSpineId": "CantStopTheFeelingWanderlust",
+        "_skinId": "Base",
+        "_fullSpriteAddress": "Assets/Data/Spine/Avatars/CantStopTheFeelingWanderlust/StaticTextures/CantStopTheFeelingWanderlust_Base_Full.png",
+        "_dancerCardSpriteAddress": "Assets/Data/Spine/Avatars/CantStopTheFeelingWanderlust/StaticTextures/CantStopTheFeelingWanderlust_Base_DancerCard.png",
+        "_portraitSpriteAddress": "Assets/Data/Spine/Avatars/CantStopTheFeelingWanderlust/StaticTextures/CantStopTheFeelingWanderlust_Base_Portrait.png",
+        "_squareSpriteAddress": "Assets/Data/Spine/Avatars/CantStopTheFeelingWanderlust/StaticTextures/CantStopTheFeelingWanderlust_Base_Square.png",
+        "_hudSpriteAddress": "Assets/Data/Spine/Avatars/CantStopTheFeelingWanderlust/StaticTextures/CantStopTheFeelingWanderlust_Base_Hud.png",
+        "_bannerSpriteAddress": "Assets/Data/Spine/Avatars/CantStopTheFeelingWanderlust/StaticTextures/CantStopTheFeelingWanderlust_Base_Banner.png",
+        "_cursorSpriteAddress": "Assets/Data/Spine/Avatars/CantStopTheFeelingWanderlust/StaticTextures/CantStopTheFeelingWanderlust_Base_Cursor.png"
+      },
+      {
+        "_id": "59c0eed6-8dd2-41cf-a57c-42c38edef7b0",
+        "_nameLocId": 2409,
+        "_rarity": 0,
+        "_avatarSpineId": "CmonPanda",
+        "_skinId": "Base",
+        "_fullSpriteAddress": "Assets/Data/Spine/Avatars/CmonPanda/StaticTextures/CmonPanda_Base_Full.png",
+        "_dancerCardSpriteAddress": "Assets/Data/Spine/Avatars/CmonPanda/StaticTextures/CmonPanda_Base_DancerCard.png",
+        "_portraitSpriteAddress": "Assets/Data/Spine/Avatars/CmonPanda/StaticTextures/CmonPanda_Base_Portrait.png",
+        "_squareSpriteAddress": "Assets/Data/Spine/Avatars/CmonPanda/StaticTextures/CmonPanda_Base_Square.png",
+        "_hudSpriteAddress": "Assets/Data/Spine/Avatars/CmonPanda/StaticTextures/CmonPanda_Base_Hud.png",
+        "_bannerSpriteAddress": "Assets/Data/Spine/Avatars/CmonPanda/StaticTextures/CmonPanda_Base_Banner.png",
+        "_cursorSpriteAddress": "Assets/Data/Spine/Avatars/CmonPanda/StaticTextures/CmonPanda_Base_Cursor.png"
+      },
+      {
+        "_id": "9e6b2b29-d908-421d-8c87-c3d2e4b8b5bb",
+        "_nameLocId": 2495,
+        "_rarity": 0,
+        "_avatarSpineId": "CantStopTheFeelingSara",
+        "_skinId": "Base",
+        "_fullSpriteAddress": "Assets/Data/Spine/Avatars/CantStopTheFeelingSara/StaticTextures/CantStopTheFeelingSara_Base_Full.png",
+        "_dancerCardSpriteAddress": "Assets/Data/Spine/Avatars/CantStopTheFeelingSara/StaticTextures/CantStopTheFeelingSara_Base_DancerCard.png",
+        "_portraitSpriteAddress": "Assets/Data/Spine/Avatars/CantStopTheFeelingSara/StaticTextures/CantStopTheFeelingSara_Base_Portrait.png",
+        "_squareSpriteAddress": "Assets/Data/Spine/Avatars/CantStopTheFeelingSara/StaticTextures/CantStopTheFeelingSara_Base_Square.png",
+        "_hudSpriteAddress": "Assets/Data/Spine/Avatars/CantStopTheFeelingSara/StaticTextures/CantStopTheFeelingSara_Base_Hud.png",
+        "_bannerSpriteAddress": "Assets/Data/Spine/Avatars/CantStopTheFeelingSara/StaticTextures/CantStopTheFeelingSara_Base_Banner.png",
+        "_cursorSpriteAddress": "Assets/Data/Spine/Avatars/CantStopTheFeelingSara/StaticTextures/CantStopTheFeelingSara_Base_Cursor.png"
+      },
+      {
+        "_id": "98b218f1-6a2d-49fc-ab02-f6bef28f6fe9",
+        "_nameLocId": 2477,
+        "_rarity": 0,
+        "_avatarSpineId": "RatherBeMihaly",
+        "_skinId": "Base",
+        "_fullSpriteAddress": "Assets/Data/Spine/Avatars/RatherBeMihaly/StaticTextures/RatherBeMihaly_Base_Full.png",
+        "_dancerCardSpriteAddress": "Assets/Data/Spine/Avatars/RatherBeMihaly/StaticTextures/RatherBeMihaly_Base_DancerCard.png",
+        "_portraitSpriteAddress": "Assets/Data/Spine/Avatars/RatherBeMihaly/StaticTextures/RatherBeMihaly_Base_Portrait.png",
+        "_squareSpriteAddress": "Assets/Data/Spine/Avatars/RatherBeMihaly/StaticTextures/RatherBeMihaly_Base_Square.png",
+        "_hudSpriteAddress": "Assets/Data/Spine/Avatars/RatherBeMihaly/StaticTextures/RatherBeMihaly_Base_Hud.png",
+        "_bannerSpriteAddress": "Assets/Data/Spine/Avatars/RatherBeMihaly/StaticTextures/RatherBeMihaly_Base_Banner.png",
+        "_cursorSpriteAddress": "Assets/Data/Spine/Avatars/RatherBeMihaly/StaticTextures/RatherBeMihaly_Base_Cursor.png"
+      }
+    ],
+    "<Backgrounds>k__BackingField": [
+      {
+        "_id": "b8ed7171-0881-43a5-8544-281d7ae8ee0b",
+        "_nameLocId": 2760,
+        "_rarity": 0,
+        "_fullSpriteAddress": "Assets/Data/Textures/Backgrounds/LoveMeLand01/Background_LoveMeLand01_Full.png",
+        "_portraitSpriteAddress": "Assets/Data/Textures/Backgrounds/LoveMeLand01/Background_LoveMeLand01_Portrait.png",
+        "_squareSpriteAddress": "Assets/Data/Textures/Backgrounds/LoveMeLand01/Background_LoveMeLand01_Square.png",
+        "_bannerSpriteAddress": "Assets/Data/Textures/Backgrounds/LoveMeLand01/Background_LoveMeLand01_Banner.png",
+        "_cursorSpriteAddress": "Assets/Data/Textures/Backgrounds/LoveMeLand01/Background_LoveMeLand01_Cursor.png",
+        "_gaugeSpriteAddress": "Assets/Data/Textures/Backgrounds/LoveMeLand01/Background_LoveMeLand01_Gauge.png"
+      }
+    ],
+    "<Borders>k__BackingField": [],
+    "<Aliases>k__BackingField": [
+      {
+        "_id": "7d347c20-8b0c-43b6-ac90-d148e389ab2c",
+        "_rarity": 0,
+        "_feminineFormLocId": 1936,
+        "_masculineFormLocId": 1937,
+        "_nonBinaryFormLocId": 1938
+      },
+      {
+        "_id": "fed6b3ad-10f6-4ca8-a0ba-3b27ecafe5c2",
+        "_rarity": 0,
+        "_feminineFormLocId": 1939,
+        "_masculineFormLocId": 1940,
+        "_nonBinaryFormLocId": 1941
+      },
+      {
+        "_id": "73d3e6b8-5ff7-45b7-b7cf-701abc0a8a49",
+        "_rarity": 0,
+        "_feminineFormLocId": 1942,
+        "_masculineFormLocId": 1943,
+        "_nonBinaryFormLocId": 1944
+      },
+      {
+        "_id": "b88756f7-49f0-4951-8849-a97b73ed47a6",
+        "_rarity": 0,
+        "_feminineFormLocId": 1945,
+        "_masculineFormLocId": 1946,
+        "_nonBinaryFormLocId": 1947
+      },
+      {
+        "_id": "9aee5e02-9209-4571-b4c8-5304b335a289",
+        "_rarity": 0,
+        "_feminineFormLocId": 1948,
+        "_masculineFormLocId": 1949,
+        "_nonBinaryFormLocId": 1950
+      },
+      {
+        "_id": "a2866a4f-5adf-4b42-bbaa-a9853a546b0e",
+        "_rarity": 0,
+        "_feminineFormLocId": 1951,
+        "_masculineFormLocId": 1952,
+        "_nonBinaryFormLocId": 1953
+      },
+      {
+        "_id": "c1e2b8cb-f466-43e8-8e16-0eb3ef2aeee4",
+        "_rarity": 0,
+        "_feminineFormLocId": 1954,
+        "_masculineFormLocId": 1955,
+        "_nonBinaryFormLocId": 1956
+      },
+      {
+        "_id": "0547cd66-7178-4b1d-84f4-0092874a261f",
+        "_rarity": 0,
+        "_feminineFormLocId": 1933,
+        "_masculineFormLocId": 1934,
+        "_nonBinaryFormLocId": 1935
+      }
+    ],
+    "<Stickers>k__BackingField": [
+      {
+        "_id": "92447018-ff05-4cef-b873-dc9d1b533e89",
+        "_nameLocId": 612,
+        "_rarity": 0,
+        "_assetAddress": "Assets/Data/ScriptableObjects/RewardItems/Stickers/StickerAssetDefinitions/Hello_StickerAssetDefinition.asset",
+        "_thumbnailAddress": "Assets/Data/Spine/Stickers/Hello/StaticTextures/Hello.png"
+      },
+      {
+        "_id": "88c7a052-bdf5-4201-8b2a-e6ee866f0872",
+        "_nameLocId": 613,
+        "_rarity": 0,
+        "_assetAddress": "Assets/Data/ScriptableObjects/RewardItems/Stickers/StickerAssetDefinitions/SeeYa_StickerAssetDefinition.asset",
+        "_thumbnailAddress": "Assets/Data/Spine/Stickers/SeeYa/StaticTextures/SeeYa.png"
+      },
+      {
+        "_id": "335ce432-e2ba-474f-8467-588f3c6bd16c",
+        "_nameLocId": 609,
+        "_rarity": 0,
+        "_assetAddress": "Assets/Data/ScriptableObjects/RewardItems/Stickers/StickerAssetDefinitions/Yes_StickerAssetDefinition.asset",
+        "_thumbnailAddress": "Assets/Data/Spine/Stickers/Yes/StaticTextures/Yes.png"
+      },
+      {
+        "_id": "6032ca01-8df6-4718-acaf-63adf8758bc7",
+        "_nameLocId": 611,
+        "_rarity": 0,
+        "_assetAddress": "Assets/Data/ScriptableObjects/RewardItems/Stickers/StickerAssetDefinitions/No_StickerAssetDefinition.asset",
+        "_thumbnailAddress": "Assets/Data/Spine/Stickers/No/StaticTextures/No.png"
+      },
+      {
+        "_id": "a8cca1f8-73c8-4422-8fce-ea6cac70fcac",
+        "_nameLocId": 614,
+        "_rarity": 0,
+        "_assetAddress": "Assets/Data/ScriptableObjects/RewardItems/Stickers/StickerAssetDefinitions/Smiling_StickerAssetDefinition.asset",
+        "_thumbnailAddress": "Assets/Data/Spine/Stickers/Smiling/StaticTextures/Smiling.png"
+      },
+      {
+        "_id": "40f8e714-002d-4528-b03a-3a3527f06f7a",
+        "_nameLocId": 615,
+        "_rarity": 0,
+        "_assetAddress": "Assets/Data/ScriptableObjects/RewardItems/Stickers/StickerAssetDefinitions/Bravo_StickerAssetDefinition.asset",
+        "_thumbnailAddress": "Assets/Data/Spine/Stickers/Bravo/StaticTextures/Bravo.png"
+      }
+    ],
+    "<ScoringFXs>k__BackingField": [
+      {
+        "_id": "fe129d54-1ab3-45a5-8940-04ac4f7be13e",
+        "_nameLocId": 640,
+        "_rarity": 0,
+        "_assetAddress": "Assets/Data/Spine/ScoringFXs/Basic/ScoringFX_Basic_SkeletonData.asset",
+        "_thumbnailAddress": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_Basic.psd"
+      }
+    ],
+    "<VictoryFXs>k__BackingField": [
+      {
+        "_id": "653a1cfc-09c8-494b-96e3-ed7c47083f15",
+        "_nameLocId": 644,
+        "_rarity": 0,
+        "_assetAddress": "Assets/Data/ScriptableObjects/RewardItems/VictoryFXs/VictoryFXDefinitions/VVFX_AbstractCartoonShapes_Common.asset",
+        "_thumbnailAddress": "Assets/Data/Textures/Thumbnails/VictoryFXs/Thumbnail_VVFX_AbstractCartoonShapes.psd"
+      }
+    ]
+  },
+  "EmotesSaveData": {
+    "Sound": 1,
+    "Animation": 1
+  },
+  "Avatars Settings": {
+    "<BaseAvatarMaterial>k__BackingField": {
+      "m_FileID": 0,
+      "m_PathID": 1632386321870069795
+    },
+    "<OriginalCardSize>k__BackingField": {
+      "x": 2254.0,
+      "y": 4008.0
+    },
+    "<SpineOriginOffset>k__BackingField": {
+      "x": 1127.0,
+      "y": 240.0
+    }
+  },
+  "PrestigeQualityLocIds": {
+    "<BronzePrestigeLocId>k__BackingField": 3344,
+    "<SilverPrestigeLocId>k__BackingField": 3345,
+    "<GoldPrestigeLocId>k__BackingField": 3346,
+    "<DiamondPrestigeLocId>k__BackingField": 3347,
+    "<PlatinumPrestigeLocId>k__BackingField": 3348,
+    "<RainbowPrestigeLocId>k__BackingField": 3349,
+    "<Rainbow1PrestigeLocId>k__BackingField": 3350,
+    "<Rainbow2PrestigeLocId>k__BackingField": 3351,
+    "<Rainbow3PrestigeLocId>k__BackingField": 3352
+  },
+  "FirstDancerCardCreationConfig": {
+    "BackgroundId": "b8ed7171-0881-43a5-8544-281d7ae8ee0b",
+    "AliasId": "a2866a4f-5adf-4b42-bbaa-a9853a546b0e",
+    "StickerIds": [
+      "92447018-ff05-4cef-b873-dc9d1b533e89",
+      "88c7a052-bdf5-4201-8b2a-e6ee866f0872",
+      "335ce432-e2ba-474f-8467-588f3c6bd16c",
+      "6032ca01-8df6-4718-acaf-63adf8758bc7",
+      "a8cca1f8-73c8-4422-8fce-ea6cac70fcac",
+      "40f8e714-002d-4528-b03a-3a3527f06f7a"
+    ],
+    "ScoringFxId": "fe129d54-1ab3-45a5-8940-04ac4f7be13e",
+    "VictoryFxId": "653a1cfc-09c8-494b-96e3-ed7c47083f15"
+  },
+  "ExtractedFlagSprites": [
+    "AD",
+    "AE",
+    "AG",
+    "AI",
+    "AL",
+    "AN",
+    "AO",
+    "AR",
+    "AT",
+    "AU",
+    "AW",
+    "AZ",
+    "BA",
+    "BB",
+    "BE",
+    "BG",
+    "BH",
+    "BM",
+    "BO",
+    "BR",
+    "BS",
+    "BW",
+    "BZ",
+    "CA",
+    "CH",
+    "CL",
+    "CN",
+    "CO",
+    "CR",
+    "CY",
+    "CZ",
+    "DE",
+    "DJ",
+    "DK",
+    "DM",
+    "DO",
+    "EC",
+    "EE",
+    "EG",
+    "ER",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GD",
+    "GF",
+    "GG",
+    "GH",
+    "GP",
+    "GR",
+    "GT",
+    "GY",
+    "HK",
+    "HN",
+    "HR",
+    "HT",
+    "HU",
+    "ID",
+    "IE",
+    "IL",
+    "IN",
+    "IS",
+    "IT",
+    "JE",
+    "JM",
+    "JO",
+    "JP",
+    "KN",
+    "KR",
+    "KW",
+    "KY",
+    "LB",
+    "LC",
+    "LI",
+    "LS",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "ME",
+    "MK",
+    "ML",
+    "MO",
+    "MQ",
+    "MR",
+    "MS",
+    "MT",
+    "MX",
+    "MY",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "NI",
+    "NL",
+    "NO",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PH",
+    "PL",
+    "PT",
+    "PY",
+    "QA",
+    "RO",
+    "RS",
+    "RU",
+    "SA",
+    "SD",
+    "SE",
+    "SG",
+    "SI",
+    "SK",
+    "SM",
+    "SO",
+    "SR",
+    "SV",
+    "SY",
+    "SZ",
+    "TC",
+    "TD",
+    "TH",
+    "TR",
+    "TT",
+    "TW",
+    "UA",
+    "UBI",
+    "US",
+    "UY",
+    "VA",
+    "VC",
+    "VE",
+    "VG",
+    "VI",
+    "ZA",
+    "ZM",
+    "ZW"
+  ],
+  "ExtractedPrestigeSprites": [
+    "PrestigeLevel_Bronze1",
+    "PrestigeLevel_Gold1",
+    "PrestigeLevel_Master1",
+    "PrestigeLevel_Platinum1",
+    "PrestigeLevel_Rainbow01",
+    "PrestigeLevel_Rainbow11",
+    "PrestigeLevel_Rainbow21",
+    "PrestigeLevel_Rainbow31",
+    "PrestigeLevel_Silver1"
+  ]
+}

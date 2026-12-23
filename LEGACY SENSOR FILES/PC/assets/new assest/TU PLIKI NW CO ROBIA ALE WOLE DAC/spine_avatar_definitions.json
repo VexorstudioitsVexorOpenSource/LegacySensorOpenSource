@@ -1,0 +1,1707 @@
+[
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "AllTheGoodGirlsPhoenix",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "AllTheGoodGirlsPhoenix_Base",
+      "AllTheGoodGirlsPhoenix_Supernova"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "80d68bc27c7ffdd47a243ecb15322d29",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "66a225b9a5c5b764e8722ed954faafff",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/AllTheGoodGirlsPhoenix/SpineSkeleton/AllTheGoodGirlsPhoenix.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/AllTheGoodGirlsPhoenix/SpineSkeleton/AllTheGoodGirlsPhoenix.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "AlwaysLookOnCthylla",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "AlwaysLookOnCthylla_Base",
+      "AlwaysLookOnCthylla_Cthulhu"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "cdeafbdfec0fb994a994443d0d23e67f",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "1e5e903f5e1e31c4092fa3d87c066b33",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/AlwaysLookOnCthylla/SpineSkeleton/AlwaysLookOnCthylla.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/AlwaysLookOnCthylla/SpineSkeleton/AlwaysLookOnCthylla.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "AnimalsDualis",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "AnimalsDualis_Base",
+      "AnimalsDualis_Centurion"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "ff03f9192b2acfd42b201ff60f5ba43b",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "783192a8d5d47bb41b6839611cd4f5c4",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/AnimalsDualis/SpineSkeleton/AnimalsDualis.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/AnimalsDualis/SpineSkeleton/AnimalsDualis.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "Bang2019GeneralJae",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "Bang2019GeneralJae_Base",
+      "Bang2019GeneralJae_Emperor"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "fc998f7d3bdf07e4dbc45ba9ffb1a072",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "5e3d671ae18a1434d8da4d931e2d788e",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/Bang2019GeneralJae/SpineSkeleton/Bang2019GeneralJae.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/Bang2019GeneralJae/SpineSkeleton/Bang2019GeneralJae.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "BloodyMaryFelicia",
+    "bundle": "96828645b9f6d5284894ec53960ab9b1.bundle",
+    "pagesNames": [
+      "BloodyMaryFelicia_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "e4928730506ec5a40ae4a7901afc2126",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/BloodyMaryFelicia/SpineSkeleton/BloodyMaryFelicia.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/BloodyMaryFelicia/SpineSkeleton/BloodyMaryFelicia.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "BoombayahSo",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "BoombayahSo_Base",
+      "BoombayahSo_RedPanda",
+      "BoombayahSo_Splash"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "b5c63c34ccf323d43a8ed51dc3505932",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "e84940240334ac2498b370cc9375f5d5",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "a5606292a289c7e45a718f730a644c41",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/BoombayahSo/SpineSkeleton/BoombayahSo.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/BoombayahSo/SpineSkeleton/BoombayahSo.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "ButtonsOnyx",
+    "bundle": "71d703c334cca9da34ebf88d05b20f22.bundle",
+    "pagesNames": [
+      "ButtonsOnyx_Base",
+      "ButtonsOnyx_Genie"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "56063f86cd74a7c408bbe6f2a5dc31ea",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "d720643edfc719c45989e4d97962c002",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/ButtonsOnyx/SpineSkeleton/ButtonsOnyx.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/ButtonsOnyx/SpineSkeleton/ButtonsOnyx.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "CantStopTheFeelingSara",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "CantStopTheFeelingSara_Base",
+      "CantStopTheFeelingSara_Bucolic"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "9fa9fcd5bb2edab4db3ebb2575d2122d",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "52a8e4ba079d36540ae77d7177458542",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/CantStopTheFeelingSara/SpineSkeleton/CantStopTheFeelingSara.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/CantStopTheFeelingSara/SpineSkeleton/CantStopTheFeelingSara.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "CantStopTheFeelingWanderlust",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "CantStopTheFeelingWanderlust_Base",
+      "CantStopTheFeelingWanderlust_Pirate"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "3e8a9ff5eab95f34fae42794566bc640",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "523345d8ef087be449bb3feca512dfee",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/CantStopTheFeelingWanderlust/SpineSkeleton/CantStopTheFeelingWanderlust.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/CantStopTheFeelingWanderlust/SpineSkeleton/CantStopTheFeelingWanderlust.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "CantStopTheFeelingWanderlustChosenOne",
+    "bundle": "71d703c334cca9da34ebf88d05b20f22.bundle",
+    "pagesNames": [
+      "CantStopTheFeelingWanderlustChosenOne_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "0f8bc0c5a11666d49bbadae73c311838",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/CantStopTheFeelingWanderlustChosenOne/SpineSkeleton/CantStopTheFeelingWanderlustChosenOne.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/CantStopTheFeelingWanderlustChosenOne/SpineSkeleton/CantStopTheFeelingWanderlustChosenOne.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "CaptainCrimson",
+    "bundle": "71d703c334cca9da34ebf88d05b20f22.bundle",
+    "pagesNames": [
+      "CaptainCrimson_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "5d4546aca43b6044099f96965ca0f205",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/CaptainCrimson/SpineSkeleton/CaptainCrimson.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/CaptainCrimson/SpineSkeleton/CaptainCrimson.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "ChiwawaInugami",
+    "bundle": "facae36f3a93c3701994e594a8e10d7a.bundle",
+    "pagesNames": [
+      "ChiwawaInugami_Base",
+      "ChiwawaInugami_Cake",
+      "ChiwawaInugami_Donut"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "50ec8eed683997a4ab87784bdbeb9de7",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "9f9cfdde0f773ae42887031579960f67",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "f268e1065d9f58e448a1c8a6ddf8a898",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/ChiwawaInugami/SpineSkeleton/ChiwawaInugami.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/ChiwawaInugami/SpineSkeleton/ChiwawaInugami.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "CmonPanda",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "CmonPanda_Base",
+      "CmonPanda_Tennis"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "a1ce7e30563886042b76c5453b1c1302",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "cf4ae03492a0de8488b49d60076e4669",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/CmonPanda/SpineSkeleton/CmonPanda.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/CmonPanda/SpineSkeleton/CmonPanda.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "Dahlia",
+    "bundle": "71d703c334cca9da34ebf88d05b20f22.bundle",
+    "pagesNames": [
+      "Dahlia_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "5eeee043b75618446848685fbacad908",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/Dahlia/SpineSkeleton/Dahlia.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/Dahlia/SpineSkeleton/Dahlia.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "DanceMonkeyKymNoe",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "DanceMonkeyKymNoe_Base",
+      "DanceMonkeyKymNoe_Halloween"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "b08079994ce207642809ab70a798b768",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "7cc4ed01cf4fd5c498b6bbce521898f5",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/DanceMonkeyKymNoe/SpineSkeleton/DanceMonkeyKymNoe.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/DanceMonkeyKymNoe/SpineSkeleton/DanceMonkeyKymNoe.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "DogsOutDoggo",
+    "bundle": "7acebd7ccd79bb7825ecab61cec2ba3b.bundle",
+    "pagesNames": [
+      "DogsOutDoggo_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "103ca17130a32434cad3069e440b4a7d",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/DogsOutDoggo/SpineSkeleton/DogsOutDoggo.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/DogsOutDoggo/SpineSkeleton/DogsOutDoggo.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "DontStopMeTheShowman",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "DontStopMeTheShowman_Bard",
+      "DontStopMeTheShowman_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "cb95c98cf8e188549b721f61840686b0",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "3c744330f4e0a1344b025569b934cc17",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/DontStopMeTheShowman/SpineSkeleton/DontStopMeTheShowman.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/DontStopMeTheShowman/SpineSkeleton/DontStopMeTheShowman.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "DynamiteJoyCe",
+    "bundle": "71d703c334cca9da34ebf88d05b20f22.bundle",
+    "pagesNames": [
+      "DynamiteJoyCe_Base",
+      "DynamiteJoyCe_Butter"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "e2b6afe7260f5e146b9783f24f38b286",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "99c8e1add6255154986369d6d2367cde",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/DynamiteJoyCe/SpineSkeleton/DynamiteJoyCe.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/DynamiteJoyCe/SpineSkeleton/DynamiteJoyCe.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "Epsilon",
+    "bundle": "facae36f3a93c3701994e594a8e10d7a.bundle",
+    "pagesNames": [
+      "Epsilon_Alternate",
+      "Epsilon_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "7b490a478d9c41347b9d8ba5fa5bb83d",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "b3ae6dc53ca089049b5c19f0d44b04b5",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/Epsilon/SpineSkeleton/Epsilon.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/Epsilon/SpineSkeleton/Epsilon.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "EuphoriaCrystal",
+    "bundle": "5a8f6b0fe265f774be7a4e256de1d625.bundle",
+    "pagesNames": [
+      "EuphoriaCrystal_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "111cebae97f0ed44bb0b173b13a3dd78",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/EuphoriaCrystal/SpineSkeleton/EuphoriaCrystal.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/EuphoriaCrystal/SpineSkeleton/EuphoriaCrystal.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "FinesseYakini",
+    "bundle": "274873578a57ff118da4ffbd8012945c.bundle",
+    "pagesNames": [
+      "FinesseYakini_Base",
+      "FinesseYakini_Journalist"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "5a0a0aab206d33440b7d061ff1560b6f",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "18027785f1c55c44ba6a3c2e6ce6b7a3",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/FinesseYakini/SpineSkeleton/FinesseYakini.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/FinesseYakini/SpineSkeleton/FinesseYakini.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "GiveThatWolfJames",
+    "bundle": "5a8f6b0fe265f774be7a4e256de1d625.bundle",
+    "pagesNames": [
+      "GiveThatWolfJames_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "2b3d5fd3248abec48ac95ec676947c30",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/GiveThatWolfJames/SpineSkeleton/GiveThatWolfJames.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/GiveThatWolfJames/SpineSkeleton/GiveThatWolfJames.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "HotNColdTheBride",
+    "bundle": "847eac0208d8108341fa6a7a18b9235c.bundle",
+    "pagesNames": [
+      "HotNColdTheBride_Base",
+      "HotNColdTheBride_Psycho"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "345e84caf5b080b48ac86679a8820d09",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "47ac9f1e87256a2449630b7acb41ba81",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/HotNColdTheBride/SpineSkeleton/HotNColdTheBride.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/HotNColdTheBride/SpineSkeleton/HotNColdTheBride.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "HowYouLikeThatKassy",
+    "bundle": "71d703c334cca9da34ebf88d05b20f22.bundle",
+    "pagesNames": [
+      "HowYouLikeThatKassy_Base",
+      "HowYouLikeThatKassy_Classic"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "56135a7ca32aebd45bbc1c4b781e810d",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "530f2588d45a0c649b0d98b1098aff44",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/HowYouLikeThatKassy/SpineSkeleton/HowYouLikeThatKassy.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/HowYouLikeThatKassy/SpineSkeleton/HowYouLikeThatKassy.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "IWannaDanceApril",
+    "bundle": "71d703c334cca9da34ebf88d05b20f22.bundle",
+    "pagesNames": [
+      "IWannaDanceApril_Base",
+      "IWannaDanceApril_Party"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "c35f341d10006344dbf72c6a91469ce4",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "07b7c6339b706684da1184f99c935f97",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/IWannaDanceApril/SpineSkeleton/IWannaDanceApril.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/IWannaDanceApril/SpineSkeleton/IWannaDanceApril.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "IconaShard",
+    "bundle": "7acebd7ccd79bb7825ecab61cec2ba3b.bundle",
+    "pagesNames": [
+      "IconaShard_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "f8581112c4d4d104196d02d5d32bf5f5",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/IconaShard/SpineSkeleton/IconaShard.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/IconaShard/SpineSkeleton/IconaShard.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "InTheNavyChattyBird",
+    "bundle": "96828645b9f6d5284894ec53960ab9b1.bundle",
+    "pagesNames": [
+      "InTheNavyChattyBird_Base",
+      "InTheNavyChattyBird_Raven"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "8225ffc3952362548adf31acfb1b1e5b",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "bfe0e03c30382d64886a5b12a31a7c82",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/InTheNavyChattyBird/SpineSkeleton/InTheNavyChattyBird.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/InTheNavyChattyBird/SpineSkeleton/InTheNavyChattyBird.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "KulikiKulikitaCat",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "KulikiKulikitaCat_Base",
+      "KulikiKulikitaCat_Fluffy",
+      "KulikiKulikitaCat_Punk"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "6b9a3972b4511f644ac06d05798f0703",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "c87a7a26fd93b504db6a63e814cf882a",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "d2236803e72b2094f92412c2eaff83cd",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/KulikiKulikitaCat/SpineSkeleton/KulikiKulikitaCat.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/KulikiKulikitaCat/SpineSkeleton/KulikiKulikitaCat.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "Lilas",
+    "bundle": "facae36f3a93c3701994e594a8e10d7a.bundle",
+    "pagesNames": [
+      "Lilas_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "705e8a8b7fe32bf439c13482359e41ff",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/Lilas/SpineSkeleton/Lilas.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/Lilas/SpineSkeleton/Lilas.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "LocketOutJackRose",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "LocketOutJackRose_Base",
+      "LocketOutJackRose_Romantic"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "3ac47e1181b30d94a97ecee8967489f9",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "75e8d1dfb28b5584b975ab169a911ae6",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/LocketOutJackRose/SpineSkeleton/LocketOutJackRose.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/LocketOutJackRose/SpineSkeleton/LocketOutJackRose.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "LocketOutJackRoseChild",
+    "bundle": "26294569d8fde27bd111bcfa13372309.bundle",
+    "pagesNames": [
+      "LocketOutJackRoseChild_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "ed2ac6ce7bdc1f547b1e73a24a0bbf3b",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/LocketOutJackRoseChild/SpineSkeleton/LocketOutJackRoseChild.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/LocketOutJackRoseChild/SpineSkeleton/LocketOutJackRoseChild.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "MaItuKanDake",
+    "bundle": "5a8f6b0fe265f774be7a4e256de1d625.bundle",
+    "pagesNames": [
+      "MaItuKanDake_Base",
+      "MaItuKanDake_Future"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "90282292816037941afa7946f2b0f08d",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "9510679bc47fa8a4f8aebf21c912b777",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/MaItuKanDake/SpineSkeleton/MaItuKanDake.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/MaItuKanDake/SpineSkeleton/MaItuKanDake.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "MakeItJingleRudolf",
+    "bundle": "26294569d8fde27bd111bcfa13372309.bundle",
+    "pagesNames": [
+      "MakeItJingleRudolf_Base",
+      "MakeItJingleRudolf_Tennis"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "98b95a4139d2e14418da79b235b3eb76",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "9ab0382b4834b67458ec7792f6f65d42",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/MakeItJingleRudolf/SpineSkeleton/MakeItJingleRudolf.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/MakeItJingleRudolf/SpineSkeleton/MakeItJingleRudolf.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "ManeaterLilith",
+    "bundle": "7acebd7ccd79bb7825ecab61cec2ba3b.bundle",
+    "pagesNames": [
+      "ManeaterLilith_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "bc77e41ea6dccc7489c6272bb51595cd",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/ManeaterLilith/SpineSkeleton/ManeaterLilith.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/ManeaterLilith/SpineSkeleton/ManeaterLilith.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "MightyRealScarletGold",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "MightyRealScarletGold_Base",
+      "MightyRealScarletGold_SamsonGarnet"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "52a3f61c9c4630a4fbfb9ecbd57cbe69",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "31b447e6e9e8bc746884c4c26e213257",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/MightyRealScarletGold/SpineSkeleton/MightyRealScarletGold.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/MightyRealScarletGold/SpineSkeleton/MightyRealScarletGold.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "MoodPolo",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "MoodPolo_Base",
+      "MoodPolo_Explorer",
+      "MoodPolo_Splash"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "f2a32706b44437945bf3f7a8dfab7750",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "c86999c2719c52c4bb120e90eb0f23d5",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "be888ce884b43a04d854e878c0e35a96",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/MoodPolo/SpineSkeleton/MoodPolo.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/MoodPolo/SpineSkeleton/MoodPolo.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "MoreAltSeraphine",
+    "bundle": "1a934325805fd4f5203307a1b7fbfaec.bundle",
+    "pagesNames": [
+      "MoreAltSeraphine_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "eb30409ada9a90b498a68d8da5f02c99",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/MoreAltSeraphine/SpineSkeleton/MoreAltSeraphine.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/MoreAltSeraphine/SpineSkeleton/MoreAltSeraphine.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "Neo",
+    "bundle": "facae36f3a93c3701994e594a8e10d7a.bundle",
+    "pagesNames": [
+      "Neo_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "f531a2dcfe155eb44adf62252c5d9358",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/Neo/SpineSkeleton/Neo.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/Neo/SpineSkeleton/Neo.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "PartySaraHuman",
+    "bundle": "71d703c334cca9da34ebf88d05b20f22.bundle",
+    "pagesNames": [
+      "PartySaraHuman_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "5830e0f36a7d70e44b79f5fb78fc66cb",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/PartySaraHuman/SpineSkeleton/PartySaraHuman.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/PartySaraHuman/SpineSkeleton/PartySaraHuman.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "PhysicalBrezziana",
+    "bundle": "847eac0208d8108341fa6a7a18b9235c.bundle",
+    "pagesNames": [
+      "PhysicalBrezziana_Base",
+      "PhysicalBrezziana_Holiday"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "a92fba989525eec4395d2b7d89419b0b",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "0985dba2733330f498c676b21df38e57",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/PhysicalBrezziana/SpineSkeleton/PhysicalBrezziana.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/PhysicalBrezziana/SpineSkeleton/PhysicalBrezziana.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "PhysicalBrezzianaUltimate",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "PhysicalBrezzianaUltimate_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "4b3bd6114406f6244a741526d39cec2e",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/PhysicalBrezzianaUltimate/SpineSkeleton/PhysicalBrezzianaUltimate.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/PhysicalBrezzianaUltimate/SpineSkeleton/PhysicalBrezzianaUltimate.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "PlaygroundJinx",
+    "bundle": "1a934325805fd4f5203307a1b7fbfaec.bundle",
+    "pagesNames": [
+      "PlaygroundJinx_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "c5f508fc4a4b5ff4baa11e3fca66c780",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/PlaygroundJinx/SpineSkeleton/PlaygroundJinx.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/PlaygroundJinx/SpineSkeleton/PlaygroundJinx.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "QueTirePaLanteSavelinaFuego",
+    "bundle": "96828645b9f6d5284894ec53960ab9b1.bundle",
+    "pagesNames": [
+      "QueTirePaLanteSavelinaFuego_Base",
+      "QueTirePaLanteSavelinaFuego_Training"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "44574b7f3718cae48a93bae77c245116",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "f6724155819e3a8418e40cd7b5841d57",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/QueTirePaLanteSavelinaFuego/SpineSkeleton/QueTirePaLanteSavelinaFuego.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/QueTirePaLanteSavelinaFuego/SpineSkeleton/QueTirePaLanteSavelinaFuego.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "RasputinRasputin",
+    "bundle": "847eac0208d8108341fa6a7a18b9235c.bundle",
+    "pagesNames": [
+      "RasputinRasputin_Base",
+      "RasputinRasputin_Groom"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "8768e35c8635c504c9826d9cd1a87b49",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "9a5734df723479d4a826cc669ee07e2d",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/RasputinRasputin/SpineSkeleton/RasputinRasputin.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/RasputinRasputin/SpineSkeleton/RasputinRasputin.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "RatherBeMasterPanda",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "RatherBeMasterPanda_Base",
+      "RatherBeMasterPanda_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "b950e80981f20794b8467cee2bf7d817",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "b950e80981f20794b8467cee2bf7d817",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/RatherBeMasterPanda/SpineSkeleton/RatherBeMasterPanda.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/RatherBeMasterPanda/SpineSkeleton/RatherBeMasterPanda.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "RatherBeMihaly",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "RatherBeMihaly_Base",
+      "RatherBeMihaly_SolarPunk"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "23809de24df4ac647b746f39f668bbad",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "fce65ff9c1218224099e5ce5a82c85da",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/RatherBeMihaly/SpineSkeleton/RatherBeMihaly.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/RatherBeMihaly/SpineSkeleton/RatherBeMihaly.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "RatherBeMihalyFlow",
+    "bundle": "96828645b9f6d5284894ec53960ab9b1.bundle",
+    "pagesNames": [
+      "RatherBeMihalyFlow_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "313abee68419a0f4cb9b60e02e9e3a7a",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/RatherBeMihalyFlow/SpineSkeleton/RatherBeMihalyFlow.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/RatherBeMihalyFlow/SpineSkeleton/RatherBeMihalyFlow.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "RockYourBodyTraveller",
+    "bundle": "7acebd7ccd79bb7825ecab61cec2ba3b.bundle",
+    "pagesNames": [
+      "RockYourBodyTraveller_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "bb0ac1d8a83c0ad459767e279a065002",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/RockYourBodyTraveller/SpineSkeleton/RockYourBodyTraveller.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/RockYourBodyTraveller/SpineSkeleton/RockYourBodyTraveller.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "ScreamNShoutAlamar",
+    "bundle": "274873578a57ff118da4ffbd8012945c.bundle",
+    "pagesNames": [
+      "ScreamNShoutAlamar_Base",
+      "ScreamNShoutAlamar_GoldDandy"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "0fbeb0f5eb3c4824386c148b61ea6ec8",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "03506a4a8f33f8b44a3156092e7d94ac",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/ScreamNShoutAlamar/SpineSkeleton/ScreamNShoutAlamar.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/ScreamNShoutAlamar/SpineSkeleton/ScreamNShoutAlamar.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "SloMoEsterella",
+    "bundle": "5a8f6b0fe265f774be7a4e256de1d625.bundle",
+    "pagesNames": [
+      "SloMoEsterella_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "7901b7626f86d1446a871b885c153775",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/SloMoEsterella/SpineSkeleton/SloMoEsterella.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/SloMoEsterella/SpineSkeleton/SloMoEsterella.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "SoyYoNiki",
+    "bundle": "26294569d8fde27bd111bcfa13372309.bundle",
+    "pagesNames": [
+      "SoyYoNiki_Base",
+      "SoyYoNiki_RedHidingHood"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "638ae66c9df736f45bcd15d2215c8eec",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "0d113a65f599b424db154769a7e5fd7f",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/SoyYoNiki/SpineSkeleton/SoyYoNiki.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/SoyYoNiki/SpineSkeleton/SoyYoNiki.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "StarshipsOneeka",
+    "bundle": "facae36f3a93c3701994e594a8e10d7a.bundle",
+    "pagesNames": [
+      "StarshipsOneeka_Ballerina",
+      "StarshipsOneeka_Base",
+      "StarshipsOneeka_Unicorn"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "1a825d6d6efd7f94bad7ee7d61b5ccae",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "e3ac0d704b50e074c8da22c940b87fc8",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "d99769a0c333dd34e837445c8ade6cc0",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/StarshipsOneeka/SpineSkeleton/StarshipsOneeka.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/StarshipsOneeka/SpineSkeleton/StarshipsOneeka.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "SunroofScotty",
+    "bundle": "96828645b9f6d5284894ec53960ab9b1.bundle",
+    "pagesNames": [
+      "SunroofScotty_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "387095a566838084ca3ff6bf8f86797d",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/SunroofScotty/SpineSkeleton/SunroofScotty.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/SunroofScotty/SpineSkeleton/SunroofScotty.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "TGIFLizaFriday",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "TGIFLizaFriday_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "409de0ff62d4f254cb7f7d5fe2ad0dce",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/TGIFLizaFriday/SpineSkeleton/TGIFLizaFriday.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/TGIFLizaFriday/SpineSkeleton/TGIFLizaFriday.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "ThinkAboutThingsFlake",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "ThinkAboutThingsFlake_Base",
+      "ThinkAboutThingsFlake_WoodElf"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "1e92b5d53b55e22459dec7ca563e7ead",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "12645a63d86d50446b47f091443a8cd5",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/ThinkAboutThingsFlake/SpineSkeleton/ThinkAboutThingsFlake.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/ThinkAboutThingsFlake/SpineSkeleton/ThinkAboutThingsFlake.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "ToxicAgentD",
+    "bundle": "71d703c334cca9da34ebf88d05b20f22.bundle",
+    "pagesNames": [
+      "ToxicAgentD_Base",
+      "ToxicAgentD_Nurse",
+      "ToxicAgentD_Spy"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "c93628849f096ed438383c287395bc96",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "fd5f133414e63e34c8956b5fcfc57dc9",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "3ef93f118df9ed14da2a26b7e1f00fb0",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/ToxicAgentD/SpineSkeleton/ToxicAgentD.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/ToxicAgentD/SpineSkeleton/ToxicAgentD.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "ToyNest",
+    "bundle": "5a8f6b0fe265f774be7a4e256de1d625.bundle",
+    "pagesNames": [
+      "ToyNest_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "b603a83b9e92ede49b542b1eba0fcf48",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/ToyNest/SpineSkeleton/ToyNest.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/ToyNest/SpineSkeleton/ToyNest.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "Unai",
+    "bundle": "274873578a57ff118da4ffbd8012945c.bundle",
+    "pagesNames": [
+      "Unai_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "9a0cdc0ea39551941882472d8ee8907c",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/Unai/SpineSkeleton/Unai.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/Unai/SpineSkeleton/Unai.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "WhineUpGabriela",
+    "bundle": "71d703c334cca9da34ebf88d05b20f22.bundle",
+    "pagesNames": [
+      "WhineUpGabriela_Base",
+      "WhineUpGabriela_Graffiti"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "29cdc8f2eeabccd47bd906cfdfa6937b",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "8c9ba461de874074497095fb25644840",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/WhineUpGabriela/SpineSkeleton/WhineUpGabriela.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/WhineUpGabriela/SpineSkeleton/WhineUpGabriela.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "WitchNightSwan",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "WitchNightSwan_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "71167c82522af6340bcafe252410618a",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/WitchNightSwan/SpineSkeleton/WitchNightSwan.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/WitchNightSwan/SpineSkeleton/WitchNightSwan.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "WithoutMeAltAmanita",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "WithoutMeAltAmanita_Base",
+      "WithoutMeAltAmanita_DaphneLantana"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "ddb9fccab7490e640bf22b3d86c4ae49",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "cc94eb66d7c46f940bf5d3e71953b557",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/WithoutMeAltAmanita/SpineSkeleton/WithoutMeAltAmanita.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/WithoutMeAltAmanita/SpineSkeleton/WithoutMeAltAmanita.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "WithoutMeHairman",
+    "bundle": "71d703c334cca9da34ebf88d05b20f22.bundle",
+    "pagesNames": [
+      "WithoutMeHairman_Base",
+      "WithoutMeHairman_Future"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "c3c34f91bc2fb9741bff6a227d9beae8",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "43dc4a6fc82cbab429630605c698e2af",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/WithoutMeHairman/SpineSkeleton/WithoutMeHairman.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/WithoutMeHairman/SpineSkeleton/WithoutMeHairman.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "YouShouldSara",
+    "bundle": "71d703c334cca9da34ebf88d05b20f22.bundle",
+    "pagesNames": [
+      "YouShouldSara_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "390129dd348dcf74c80d54d9002b92db",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/YouShouldSara/SpineSkeleton/YouShouldSara.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/YouShouldSara/SpineSkeleton/YouShouldSara.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "ZenitMichiya",
+    "bundle": "fffac4c2d8b8cce82541a3c9bc04b6ae.bundle",
+    "pagesNames": [
+      "ZenitMichiya_Base",
+      "ZenitMichiya_Sakura"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "6097060351b4a2b41b19d4e4632ed565",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "42e84732727270c4b9bdd146ad11fb17",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/ZenitMichiya/SpineSkeleton/ZenitMichiya.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/ZenitMichiya/SpineSkeleton/ZenitMichiya.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "BigBadFrogChuckRibbit",
+    "bundle": "7b36bddeeaa5adca1a9958d2eaa54725.bundle",
+    "pagesNames": [
+      "BigBadFrogChuckRibbit_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "40ee2bb9556075a49b598eb64d1badb3",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/BigBadFrogChuckRibbit/SpineSkeleton/BigBadFrogChuckRibbit.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/BigBadFrogChuckRibbit/SpineSkeleton/BigBadFrogChuckRibbit.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "BrandyStarzULC",
+    "bundle": "7b36bddeeaa5adca1a9958d2eaa54725.bundle",
+    "pagesNames": [
+      "BrandyStarzULC",
+      "BrandyStarzULC_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "dc5912ac6b3c4e4408ed6900107d95fd",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "8416363a6f919a441a3bb4e564a65f3b",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/BrandyStarzULC/SpineSkeleton/BrandyStarzULC.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/BrandyStarzULC/SpineSkeleton/BrandyStarzULC.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "CantTameHerClementine",
+    "bundle": "7b36bddeeaa5adca1a9958d2eaa54725.bundle",
+    "pagesNames": [
+      "CantTameHerClementine_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "05eff156097c313419e64d33f0b50a84",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/CantTameHerClementine/SpineSkeleton/CantTameHerClementine.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/CantTameHerClementine/SpineSkeleton/CantTameHerClementine.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "Dinosaur",
+    "bundle": "e38a7c2b3df6213296e6b75464b348f9.bundle",
+    "pagesNames": [
+      "Dinosaur_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "2e21ab8839bf9514c9074f3955294709",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/Dinosaur/SpineSkeleton/Dinosaur.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/Dinosaur/SpineSkeleton/Dinosaur.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "DrGigavolt",
+    "bundle": "7b36bddeeaa5adca1a9958d2eaa54725.bundle",
+    "pagesNames": [
+      "DrGigavolt_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "c53c1999cb9537242a3362170e78cf5c",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/DrGigavolt/SpineSkeleton/DrGigavolt.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/DrGigavolt/SpineSkeleton/DrGigavolt.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "Gigavolt",
+    "bundle": "e38a7c2b3df6213296e6b75464b348f9.bundle",
+    "pagesNames": [
+      "Gigavolt_Base",
+      "Gigavolt_Thinking"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "11e7845e058a8c44d98878a5748c5ec1",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "ea6f89817e1a8b341b7b009bbd6c584b",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/Gigavolt/SpineSkeleton/Gigavolt.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/Gigavolt/SpineSkeleton/Gigavolt.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "GiveMeEverythingMrDanzflow",
+    "bundle": "7b36bddeeaa5adca1a9958d2eaa54725.bundle",
+    "pagesNames": [
+      "GiveMeEverythingMrDanzflow_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "87e601e79aba86149a45b71a732f5534",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/GiveMeEverythingMrDanzflow/SpineSkeleton/GiveMeEverythingMrDanzflow.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/GiveMeEverythingMrDanzflow/SpineSkeleton/GiveMeEverythingMrDanzflow.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "HotToGoCaptainThalie",
+    "bundle": "7b36bddeeaa5adca1a9958d2eaa54725.bundle",
+    "pagesNames": [
+      "HotToGoCaptainThalie",
+      "HotToGoCaptainThalie_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "c19ae5f6ae0c06a49aae012a62b8870c",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "92c5b4de0c6cf8c4aa1b2fcd118edd51",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/HotToGoCaptainThalie/SpineSkeleton/HotToGoCaptainThalie.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/HotToGoCaptainThalie/SpineSkeleton/HotToGoCaptainThalie.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "Julia",
+    "bundle": "e38a7c2b3df6213296e6b75464b348f9.bundle",
+    "pagesNames": [
+      "Julia_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "96b755068f02893448e1fbc4dc1665c1",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/Julia/SpineSkeleton/Julia.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/Julia/SpineSkeleton/Julia.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "Lyra",
+    "bundle": "7b36bddeeaa5adca1a9958d2eaa54725.bundle",
+    "pagesNames": [
+      "Lyra_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "dccb2ee02c4f8f843991295e6218eee0",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/Lyra/SpineSkeleton/Lyra.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/Lyra/SpineSkeleton/Lyra.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "MammaMiaCoach",
+    "bundle": "7b36bddeeaa5adca1a9958d2eaa54725.bundle",
+    "pagesNames": [
+      "MammaMiaCoach",
+      "MammaMiaCoach_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "79e8656633d98bc42aedfa325b4ea8a2",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      },
+      {
+        "m_AssetGUID": "5ffbb270848f72b4f9abcfd754a564de",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/MammaMiaCoach/SpineSkeleton/MammaMiaCoach.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/MammaMiaCoach/SpineSkeleton/MammaMiaCoach.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "Mirage",
+    "bundle": "e38a7c2b3df6213296e6b75464b348f9.bundle",
+    "pagesNames": [
+      "Mirage_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "53bad7aa4b6a9e84fa93d4008963de48",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/Mirage/SpineSkeleton/Mirage.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/Mirage/SpineSkeleton/Mirage.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "PheaNox",
+    "bundle": "e38a7c2b3df6213296e6b75464b348f9.bundle",
+    "pagesNames": [
+      "PheaNox_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "f77e5f7048ab5774d870bf601af746b5",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/PheaNox/SpineSkeleton/PheaNox.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/PheaNox/SpineSkeleton/PheaNox.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "Professor",
+    "bundle": "e38a7c2b3df6213296e6b75464b348f9.bundle",
+    "pagesNames": [
+      "Professor_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "53a3b40aba6647e4c827885c82a8aae1",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/Professor/SpineSkeleton/Professor.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/Professor/SpineSkeleton/Professor.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "QuirkyProfessor",
+    "bundle": "e38a7c2b3df6213296e6b75464b348f9.bundle",
+    "pagesNames": [
+      "QuirkyProfessor_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "8d76ca5c70cf05c438d14245c0980637",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/QuirkyProfessor/SpineSkeleton/QuirkyProfessor.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/QuirkyProfessor/SpineSkeleton/QuirkyProfessor.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "Sally",
+    "bundle": "facae36f3a93c3701994e594a8e10d7a.bundle",
+    "pagesNames": [
+      "Sally_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "c04aae627cdb5524eb5b6c4dc97f08f1",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/Sally/SpineSkeleton/Sally.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/Sally/SpineSkeleton/Sally.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "StrongerDSBrandyStarz",
+    "bundle": "7b36bddeeaa5adca1a9958d2eaa54725.bundle",
+    "pagesNames": [
+      "StrongerDSBrandyStarz_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "1989d95df9973fd41bbcddf652e3ce81",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/StrongerDSBrandyStarz/SpineSkeleton/StrongerDSBrandyStarz.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/StrongerDSBrandyStarz/SpineSkeleton/StrongerDSBrandyStarz.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "UpTownGirlRickyRizzo",
+    "bundle": "7b36bddeeaa5adca1a9958d2eaa54725.bundle",
+    "pagesNames": [
+      "UpTownGirlRickyRizzo_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "c543e3135666e384185bf0d023f74f42",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/UpTownGirlRickyRizzo/SpineSkeleton/UpTownGirlRickyRizzo.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/UpTownGirlRickyRizzo/SpineSkeleton/UpTownGirlRickyRizzo.avataratlas"
+  },
+  {
+    "kind": "SpineAvatarDefinition",
+    "avatarSpineId": "Wannabe2027LivelyStar",
+    "bundle": "7b36bddeeaa5adca1a9958d2eaa54725.bundle",
+    "pagesNames": [
+      "Wannabe2027LivelyStar_Base"
+    ],
+    "atlasTextures": [
+      {
+        "m_AssetGUID": "51360e1051e491c4b990d64a6b37a73b",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+      }
+    ],
+    "skeletonPath": "Assets/Data/Spine/Avatars/Wannabe2027LivelyStar/SpineSkeleton/Wannabe2027LivelyStar.skel.avataranim",
+    "atlasPath": "Assets/Data/Spine/Avatars/Wannabe2027LivelyStar/SpineSkeleton/Wannabe2027LivelyStar.avataratlas"
+  }
+]

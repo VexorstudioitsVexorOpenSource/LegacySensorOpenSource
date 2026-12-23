@@ -1,0 +1,127 @@
+{
+ "arch": "x86 (32-bit)",
+ "kinect_imports": {
+  "kinect10.dll": [
+   [
+    "import",
+    "ord",
+    16
+   ],
+   [
+    "import",
+    "ord",
+    5
+   ],
+   [
+    "import",
+    "ord",
+    6
+   ],
+   [
+    "import",
+    "ord",
+    21
+   ],
+   [
+    "import",
+    "ord",
+    22
+   ],
+   [
+    "import",
+    "ord",
+    9
+   ],
+   [
+    "import",
+    "ord",
+    17
+   ],
+   [
+    "import",
+    "ord",
+    26
+   ]
+  ],
+  "kinect20.dll": [
+   [
+    "import",
+    "name",
+    "GetDefaultKinectSensor"
+   ]
+  ]
+ },
+ "strings": [
+  "Kinect10",
+  "Kinect10.dll",
+  "Kinect20",
+  "Kinect20.dll",
+  "KinectAdapter",
+  "KinectAdapter_Cafe",
+  "KinectAdapter_Durango",
+  "KinectAdapter_Orbis",
+  "KinectAdapter_Win32",
+  "KinectAdapter_fake",
+  "KinectDevice_v18sensor",
+  "KinectDevice_v20sensor",
+  "KinectGesture",
+  "KinectGesture_Impl",
+  "KinectModelMove",
+  "KinectMoves1",
+  "KinectMoves2",
+  "KinectMoves3",
+  "KinectMoves4",
+  "KinectMoves5",
+  "KinectMoves6",
+  "KinectSensor",
+  "KinectUpdate1",
+  "KinectUpdate2",
+  "KinectUpdate3",
+  "KinectUpdate4",
+  "KinectUpdate5",
+  "KinectUpdate6",
+  "Kinect_Win32"
+ ],
+ "exports": [
+  {
+   "ordinal": 5,
+   "name": "NuiGetSensorCount",
+   "forward": null
+  },
+  {
+   "ordinal": 6,
+   "name": "NuiCreateSensorByIndex",
+   "forward": null
+  },
+  {
+   "ordinal": 9,
+   "name": "NuiImageGetColorPixelCoordinatesFromDepthPixel",
+   "forward": null
+  },
+  {
+   "ordinal": 16,
+   "name": "NuiShutdown",
+   "forward": null
+  },
+  {
+   "ordinal": 17,
+   "name": "NuiSkeletonGetNextFrame",
+   "forward": null
+  },
+  {
+   "ordinal": 21,
+   "name": "NuiCreateSensorById",
+   "forward": null
+  },
+  {
+   "ordinal": 22,
+   "name": "NuiSetDeviceStatusCallback",
+   "forward": null
+  },
+  {
+   "ordinal": 26,
+   "name": "NuiSkeletonSetTrackedSkeletons",
+   "forward": null
+  }
+ ]
+}

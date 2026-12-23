@@ -1,0 +1,1562 @@
+[
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "AFK_StickerAssetDefinition",
+    "stickerId": "AFK",
+    "bundle": "a50aec2c049a0f972ce9975d3bb80c55.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/AFK/SpineSkeleton/AFK.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/AFK/SpineSkeleton/AFK.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/AFK/SpineAtlas/AFK.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/AFK/StaticTextures/AFK.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Afk_Play",
+          "id": 3839262255,
+          "guid": "A3E84E83-113B-4C5F-BE56-2CF49D29F0CC"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Angry_StickerAssetDefinition",
+    "stickerId": "Angry",
+    "bundle": "21b6ea4cae0cd31717e614b268cc0b26.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Angry/SpineSkeleton/Angry.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Angry/SpineSkeleton/Angry.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Angry/SpineAtlas/Angry.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Angry/StaticTextures/Angry.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Angry_Play",
+          "id": 3606205630,
+          "guid": "3F71DDCE-2CE9-47E1-9761-1DFC967C4463"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "AweDiscovery_StickerAssetDefinition",
+    "stickerId": "AweDiscovery",
+    "bundle": "09db6af746fca60c79720a10b4d691fb.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/AweDiscovery/SpineSkeleton/AweDiscovery.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/AweDiscovery/SpineSkeleton/AweDiscovery.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/AweDiscovery/SpineAtlas/AweDiscovery.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/AweDiscovery/StaticTextures/AweDiscovery.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_AweDiscovery_Play",
+          "id": 2213936944,
+          "guid": "7F8A12EB-6947-4613-B0A9-9C3861D77DC5"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Bedtime_StickerAssetDefinition",
+    "stickerId": "Bedtime",
+    "bundle": "f7d375d0404bc15606b6956b61844de0.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Bedtime/SpineSkeleton/Bedtime.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Bedtime/SpineSkeleton/Bedtime.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Bedtime/SpineAtlas/Bedtime.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Bedtime/StaticTextures/Bedtime.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Bedtime_Play",
+          "id": 791516937,
+          "guid": "35EB7D2E-393A-4983-9AB9-31FAA3077EF6"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "BeingProud_StickerAssetDefinition",
+    "stickerId": "BeingProud",
+    "bundle": "b64d69731e7df8450321aee482646f7f.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/BeingProud/SpineSkeleton/BeingProud.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/BeingProud/SpineSkeleton/BeingProud.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/BeingProud/SpineAtlas/BeingProud.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/BeingProud/StaticTextures/BeingProud.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_BeingProud_Play",
+          "id": 2677726976,
+          "guid": "7599511F-1FE2-407D-BDAF-A64D61CE096C"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "BloodyDance_StickerAssetDefinition",
+    "stickerId": "BloodyDance",
+    "bundle": "caa143baf2860acb7cd1f908c5405f84.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/BloodyDance/SpineSkeleton/BloodyDance.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/BloodyDance/SpineSkeleton/BloodyDance.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/BloodyDance/SpineAtlas/BloodyDance.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/BloodyDance/StaticTextures/BloodyDance.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_BloodyDance_Play",
+          "id": 3214294721,
+          "guid": "DBF89DF5-856E-436F-B38E-DE3AF52A203B"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Bravo_StickerAssetDefinition",
+    "stickerId": "Bravo",
+    "bundle": "856d7b905e128a4292dd73492976c22c.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Bravo/SpineSkeleton/Bravo.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Bravo/SpineSkeleton/Bravo.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Bravo/SpineAtlas/Bravo.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Bravo/StaticTextures/Bravo.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Bravo_Play",
+          "id": 1547425119,
+          "guid": "6589F1A1-6584-4503-AD16-A3B5E7A9F89F"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "CheesyLaugh_StickerAssetDefinition",
+    "stickerId": "CheesyLaugh",
+    "bundle": "6510a4f3f965ccce16afe72e1024aa98.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/CheesyLaugh/SpineSkeleton/CheesyLaugh.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/CheesyLaugh/SpineSkeleton/CheesyLaugh.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/CheesyLaugh/SpineAtlas/CheesyLaugh.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/CheesyLaugh/StaticTextures/CheesyLaugh.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_CheesyLaugh_Play",
+          "id": 4057192077,
+          "guid": "137DD4B0-1160-4405-92AB-67D25C3DAEB8"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "ComeOn_StickerAssetDefinition",
+    "stickerId": "ComeOn",
+    "bundle": "b83beb89bcfc517d4aca279cdc5a1967.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/ComeOn/SpineSkeleton/ComeOn.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/ComeOn/SpineSkeleton/ComeOn.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/ComeOn/SpineAtlas/ComeOn.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/ComeOn/StaticTextures/ComeOn.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_ComeOn_Play",
+          "id": 1265064450,
+          "guid": "7AF44CE8-E058-4284-97F0-A6F7357B1144"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "CoolGirl_StickerAssetDefinition",
+    "stickerId": "CoolGirl",
+    "bundle": "75896f22d957b301142293162b750b2d.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/CoolGirl/SpineSkeleton/CoolGirl.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/CoolGirl/SpineSkeleton/CoolGirl.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/CoolGirl/SpineAtlas/CoolGirl.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/CoolGirl/StaticTextures/CoolGirl.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_CoolGirl_Play",
+          "id": 3824930264,
+          "guid": "F29BD53D-7B68-455F-A8D7-3FC76E2D275B"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Crazy_StickerAssetDefinition",
+    "stickerId": "Crazy",
+    "bundle": "41c27fd7e8bbdaa4960deec9be5729ef.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Crazy/SpineSkeleton/Crazy.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Crazy/SpineSkeleton/Crazy.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Crazy/SpineAtlas/Crazy.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Crazy/StaticTextures/Crazy.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Crazy_Play",
+          "id": 372512742,
+          "guid": "6002C3A3-5369-456F-BAC9-FD1B86AD9230"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Crying_StickerAssetDefinition",
+    "stickerId": "Crying",
+    "bundle": "f1c7c63e812c794ad947fc05cf1e6a57.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Crying/SpineSkeleton/Crying.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Crying/SpineSkeleton/Crying.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Crying/SpineAtlas/Crying.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Crying/StaticTextures/Crying.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Sad_Play",
+          "id": 3946347331,
+          "guid": "29F60CE1-DAF1-453B-87DA-4C9CF9A44A02"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Crystal_StickerAssetDefinition",
+    "stickerId": "Crystal",
+    "bundle": "e75490e2c088ba69cb83433e9f95086b.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Crystal/SpineSkeleton/Crystal.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Crystal/SpineSkeleton/Crystal.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Crystal/SpineAtlas/Crystal.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Crystal/StaticTextures/Crystal.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Crystal_Play",
+          "id": 3594093469,
+          "guid": "9EA7538A-C1FB-4DD3-B799-5AF843229526"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "DontKnow_StickerAssetDefinition",
+    "stickerId": "DontKnow",
+    "bundle": "98a2b6a2f2a75ab2d3a059754a6fbb4c.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/DontKnow/SpineSkeleton/DontKnow.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/DontKnow/SpineSkeleton/DontKnow.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/DontKnow/SpineAtlas/DontKnow.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/DontKnow/StaticTextures/DontKnow.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_BeFriend_Play",
+          "id": 1054836402,
+          "guid": "2BC57061-43D0-4803-B17A-1289E7630C2A"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Ecstatic_StickerAssetDefinition",
+    "stickerId": "Ecstatic",
+    "bundle": "914780bb8273c5058ac4d1e544fda1b1.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Ecstatic/SpineSkeleton/Ecstatic.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Ecstatic/SpineSkeleton/Ecstatic.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Ecstatic/SpineAtlas/Ecstatic.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Ecstatic/StaticTextures/Ecstatic.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Ecstatic_Play",
+          "id": 2634443665,
+          "guid": "ED5DC13D-6630-4277-AE2C-4EFEB1458BAD"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "EpicSax_StickerAssetDefinition",
+    "stickerId": "EpicSax",
+    "bundle": "f8787644a21858987bd367dbee5caaaf.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/EpicSax/SpineSkeleton/EpicSax.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/EpicSax/SpineSkeleton/EpicSax.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/EpicSax/SpineAtlas/EpicSax.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/EpicSax/StaticTextures/EpicSax.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_EpicSax_Play",
+          "id": 2402385572,
+          "guid": "8DD10279-A6F0-4035-98F0-9E1BBB8AE7CB"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "EvilLaugh_StickerAssetDefinition",
+    "stickerId": "EvilLaugh",
+    "bundle": "676d12183c3b9ccb8de4a33eb8b33ac0.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/EvilLaugh/SpineSkeleton/EvilLaugh.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/EvilLaugh/SpineSkeleton/EvilLaugh.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/EvilLaugh/SpineAtlas/EvilLaugh.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/EvilLaugh/StaticTextures/EvilLaugh.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_EvilLaugh_Play",
+          "id": 1826400784,
+          "guid": "DD88831B-9B5E-4927-AAE5-EB2E1F120431"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Exhausted_StickerAssetDefinition",
+    "stickerId": "Exhausted",
+    "bundle": "c3c50ce47ce25677120f536e7f5934b8.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Exhausted/SpineSkeleton/Exhausted.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Exhausted/SpineSkeleton/Exhausted.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Exhausted/SpineAtlas/Exhausted.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Exhausted/StaticTextures/Exhausted.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Exhausted_Play",
+          "id": 2948761296,
+          "guid": "D78E55DF-DAEB-4FF4-B41C-94FA2FC30308"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "EyepatchPirate_StickerAssetDefinition",
+    "stickerId": "EyepatchPirate",
+    "bundle": "5a50e3b3060e14cdb0538dc0691a88db.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/EyepatchPirate/SpineSkeleton/EyepatchPirate.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/EyepatchPirate/SpineSkeleton/EyepatchPirate.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/EyepatchPirate/SpineAtlas/EyepatchPirate.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/EyepatchPirate/StaticTextures/EyepatchPirate.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_EyepatchPirate_Play",
+          "id": 227370163,
+          "guid": "6ABD6E44-DC50-4382-AF3D-30009850DCE8"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Farniente_StickerAssetDefinition",
+    "stickerId": "Farniente",
+    "bundle": "07ff57fa3045726473b6cc832587ded7.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Farniente/SpineSkeleton/Farniente.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Farniente/SpineSkeleton/Farniente.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Farniente/SpineAtlas/Farniente.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Farniente/StaticTextures/Farniente.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Farniente_Play",
+          "id": 1439441111,
+          "guid": "238845AE-DDE9-4C0C-81EF-EE9C6DB7F937"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "GetReady_StickerAssetDefinition",
+    "stickerId": "GetReady",
+    "bundle": "1e813a6d92a170fd2d091920e53a7606.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/GetReady/SpineSkeleton/GetReady.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/GetReady/SpineSkeleton/GetReady.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/GetReady/SpineAtlas/GetReady.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/GetReady/StaticTextures/GetReady.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_GetReady_Play",
+          "id": 3841178736,
+          "guid": "ADC08163-2546-4134-B7CC-BB5209BBC396"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Happy_StickerAssetDefinition",
+    "stickerId": "Happy",
+    "bundle": "bf577040cdc8f249bec7ec9caec4ebd7.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Happy/SpineSkeleton/Happy.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Happy/SpineSkeleton/Happy.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Happy/SpineAtlas/Happy.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Happy/StaticTextures/Happy.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_DiscoBall_Play",
+          "id": 405389272,
+          "guid": "F5E4EE18-D50E-4D21-B99C-6241CF35D794"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Hello_StickerAssetDefinition",
+    "stickerId": "Hello",
+    "bundle": "ceb17f38c86d0ab7a4ceaa1edf60e166.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Hello/SpineSkeleton/Hello.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Hello/SpineSkeleton/Hello.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Hello/SpineAtlas/Hello.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Hello/StaticTextures/Hello.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Reindeer_Play",
+          "id": 1994851029,
+          "guid": "4FC7B9E8-92C7-442E-B40C-E9F85A22F3A1"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "HighFive_StickerAssetDefinition",
+    "stickerId": "HighFive",
+    "bundle": "0a9c46690808e95676358807c95b410b.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/HighFive/SpineSkeleton/HighFive.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/HighFive/SpineSkeleton/HighFive.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/HighFive/SpineAtlas/HighFive.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/HighFive/StaticTextures/HighFive.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_HighFive_Play",
+          "id": 2394351663,
+          "guid": "8D4E3921-B9D8-46F9-B427-8462577361E2"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "HotAsHell_StickerAssetDefinition",
+    "stickerId": "HotAsHell",
+    "bundle": "a868147949507aa16fb40c4e90d65f05.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/HotAsHell/SpineSkeleton/HotAsHell.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/HotAsHell/SpineSkeleton/HotAsHell.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/HotAsHell/SpineAtlas/HotAsHell.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/HotAsHell/StaticTextures/HotAsHell.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_HotAsHell_Play",
+          "id": 35625739,
+          "guid": "BFECAEAB-3080-4C22-B647-F8F3A955E25A"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Hurrah_StickerAssetDefinition",
+    "stickerId": "Hurrah",
+    "bundle": "51cc11f10387a734a14cc0efd86fd452.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Hurrah/SpineSkeleton/Hurrah.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Hurrah/SpineSkeleton/Hurrah.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Hurrah/SpineAtlas/Hurrah.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Hurrah/StaticTextures/Hurrah.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Hurray_Play",
+          "id": 4264907658,
+          "guid": "FEE6C0A2-6416-406E-9A7F-7E3AC9513F65"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Impatient_StickerAssetDefinition",
+    "stickerId": "Impatient",
+    "bundle": "701201547ffae7dc50a08721587dee51.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Impatient/SpineSkeleton/Impatient.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Impatient/SpineSkeleton/Impatient.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Impatient/SpineAtlas/Impatient.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Impatient/StaticTextures/Impatient.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Impatient_Play",
+          "id": 2906273752,
+          "guid": "44C264EE-8327-455D-BEBE-F991D3CB83AF"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "InLove_StickerAssetDefinition",
+    "stickerId": "InLove",
+    "bundle": "bb60da0f983ce48cb0bbf59b0f34d346.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/InLove/SpineSkeleton/InLove.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/InLove/SpineSkeleton/InLove.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/InLove/SpineAtlas/InLove.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/InLove/StaticTextures/InLove.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_HeadOverHeels_Play",
+          "id": 2923250296,
+          "guid": "DBA4D935-D2B4-449F-9B26-453828996128"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Incredible_StickerAssetDefinition",
+    "stickerId": "Incredible",
+    "bundle": "27988f4242ac9b5327f16464dd4a50c1.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Incredible/SpineSkeleton/Incredible.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Incredible/SpineSkeleton/Incredible.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Incredible/SpineAtlas/Incredible.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Incredible/StaticTextures/Incredible.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Stars_Play",
+          "id": 4043172042,
+          "guid": "4E0A33BB-804D-475A-9CA2-51D4C32C9BEC"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "KoreanHeart_StickerAssetDefinition",
+    "stickerId": "KoreanHeart",
+    "bundle": "1cfadb9772bbfddc1f6602a2521165b0.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/KoreanHeart/SpineSkeleton/KoreanHeart.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/KoreanHeart/SpineSkeleton/KoreanHeart.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/KoreanHeart/SpineAtlas/KoreanHeart.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/KoreanHeart/StaticTextures/KoreanHeart.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_SweetLittleChicken_Play",
+          "id": 956557212,
+          "guid": "7CD0E82C-DA28-4051-BE94-FB56704A3084"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Laughing_StickerAssetDefinition",
+    "stickerId": "Laughing",
+    "bundle": "0f4b4c7efde4e114c999639a585b361b.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Laughing/SpineSkeleton/Laughing.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Laughing/SpineSkeleton/Laughing.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Laughing/SpineAtlas/Laughing.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Laughing/StaticTextures/Laughing.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Happy_Play",
+          "id": 1722394149,
+          "guid": "24F19D97-4323-4349-9277-BAF435D201DC"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "LovingIt_StickerAssetDefinition",
+    "stickerId": "LovingIt",
+    "bundle": "30d8d176ed076ebf9e47cea8d0964565.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/LovingIt/SpineSkeleton/LovingIt.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/LovingIt/SpineSkeleton/LovingIt.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/LovingIt/SpineAtlas/LovingIt.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/LovingIt/StaticTextures/LovingIt.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Love_Play",
+          "id": 1715122327,
+          "guid": "35545EF2-BF9C-4C47-8C7C-1B4BD4FB966E"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "LyreNymph_StickerAssetDefinition",
+    "stickerId": "LyreNymph",
+    "bundle": "cb245cc37eef3d37738135e063a10e9c.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/LyreNymph/SpineSkeleton/LyreNymph.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/LyreNymph/SpineSkeleton/LyreNymph.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/LyreNymph/SpineAtlas/LyreNymph.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/LyreNymph/StaticTextures/LyreNymph.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_LyreNymph_Play",
+          "id": 2457431865,
+          "guid": "3FA4629B-E5A3-497C-957D-2D56B2EF8125"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "MakeEyes_StickerAssetDefinition",
+    "stickerId": "MakeEyes",
+    "bundle": "07a90cf878ad19998bbdf26dbe144477.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/MakeEyes/SpineSkeleton/MakeEyes.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/MakeEyes/SpineSkeleton/MakeEyes.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/MakeEyes/SpineAtlas/MakeEyes.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/MakeEyes/StaticTextures/MakeEyes.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_MakeEyes_Play",
+          "id": 4111961463,
+          "guid": "400839F9-D238-4FB3-A205-DB8DD6869D9D"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "MakingWish_StickerAssetDefinition",
+    "stickerId": "MakingWish",
+    "bundle": "ab90e8ff7aa2e8b5c5e46dec1f1ffe92.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/MakingWish/SpineSkeleton/MakingWish.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/MakingWish/SpineSkeleton/MakingWish.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/MakingWish/SpineAtlas/MakingWish.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/MakingWish/StaticTextures/MakingWish.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_MakingWish_Play",
+          "id": 436957845,
+          "guid": "2CF2B2E3-F295-48FE-AC35-6AF6B87ECDC9"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "MillenialHeart_StickerAssetDefinition",
+    "stickerId": "MillenialHeart",
+    "bundle": "4d9bf7bbf624d2ca91825a69977e9778.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/MillenialHeart/SpineSkeleton/MillenialHeart.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/MillenialHeart/SpineSkeleton/MillenialHeart.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/MillenialHeart/SpineAtlas/MillenialHeart.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/MillenialHeart/StaticTextures/MillenialHeart.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_HandingLove_Play",
+          "id": 3544234176,
+          "guid": "2C794814-6C3F-4F16-9376-64229A86D2B5"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "MissYou_StickerAssetDefinition",
+    "stickerId": "MissYou",
+    "bundle": "ac026f8f01a7ba9b16dbce1bbf1518cb.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/MissYou/SpineSkeleton/MissYou.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/MissYou/SpineSkeleton/MissYou.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/MissYou/SpineAtlas/MissYou.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/MissYou/StaticTextures/MissYou.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_MissYou_Play",
+          "id": 3042876280,
+          "guid": "96996DD9-29A2-4CDA-BA07-5D3D35904389"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "No_StickerAssetDefinition",
+    "stickerId": "No",
+    "bundle": "4bf1cad12192b19f66ecb4ce6a1d1142.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/No/SpineSkeleton/No.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/No/SpineSkeleton/No.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/No/SpineAtlas/No.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/No/StaticTextures/No.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_OhNo_Play",
+          "id": 3363140639,
+          "guid": "9B6658DC-E9BD-4923-9609-E85B91554651"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "OMGGlasses_StickerAssetDefinition",
+    "stickerId": "OMGGlasses",
+    "bundle": "35723e3bfe0ef372c7343d6b1a18cc0f.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/OMGGlasses/SpineSkeleton/OMGGlasses.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/OMGGlasses/SpineSkeleton/OMGGlasses.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/OMGGlasses/SpineAtlas/OMGGlasses.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/OMGGlasses/StaticTextures/OMGGlasses.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_OMGGlasses_Play",
+          "id": 2409604960,
+          "guid": "34E1E287-752C-4544-A700-B171E2C9275D"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "OneLastLove_StickerAssetDefinition",
+    "stickerId": "OneLastLove",
+    "bundle": "2c30c06081b49ef0f5f5be2f3bd10d33.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/OneLastLove/SpineSkeleton/OneLastLove.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/OneLastLove/SpineSkeleton/OneLastLove.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/OneLastLove/SpineAtlas/OneLastLove.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/OneLastLove/StaticTextures/OneLastLove.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_OneLastLove_Play",
+          "id": 2420469475,
+          "guid": "11BD6478-B8D8-4541-9732-0BA7DD21739C"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Oopsie_StickerAssetDefinition",
+    "stickerId": "Oopsie",
+    "bundle": "8fbed8d9fa0419a8823f327e93d643cd.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Oopsie/SpineSkeleton/Oopsie.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Oopsie/SpineSkeleton/Oopsie.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Oopsie/SpineAtlas/Oopsie.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Oopsie/StaticTextures/Oopsie.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Oopsie_Play",
+          "id": 1981009958,
+          "guid": "7F563B4A-8252-4AF1-A0F1-F22B7191EE69"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Painting_StickerAssetDefinition",
+    "stickerId": "Painting",
+    "bundle": "9278c70a69ef27c98b89c3d70379de32.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Painting/SpineSkeleton/Painting.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Painting/SpineSkeleton/Painting.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Painting/SpineAtlas/Painting.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Painting/StaticTextures/Painting.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Painting_Play",
+          "id": 588849471,
+          "guid": "DCC3B443-BF50-4073-A0A5-D04BF08DCE0A"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "PickUpPhone_StickerAssetDefinition",
+    "stickerId": "PickUpPhone",
+    "bundle": "94074d1c5d82937d66db36f2b4ceb3c1.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/PickUpPhone/SpineSkeleton/PickUpPhone.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/PickUpPhone/SpineSkeleton/PickUpPhone.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/PickUpPhone/SpineAtlas/PickUpPhone.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/PickUpPhone/StaticTextures/PickUpPhone.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_PickUpThePhone_Play",
+          "id": 3835623942,
+          "guid": "05088C60-C6CD-404A-BAAC-B50CD0775E11"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "ProudOfYou_StickerAssetDefinition",
+    "stickerId": "ProudOfYou",
+    "bundle": "001c06e60db6c3f430633e73046d0663.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/ProudOfYou/SpineSkeleton/ProudOfYou.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/ProudOfYou/SpineSkeleton/ProudOfYou.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/ProudOfYou/SpineAtlas/ProudOfYou.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/ProudOfYou/StaticTextures/ProudOfYou.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_DoneMeProud_Play",
+          "id": 2506993015,
+          "guid": "6C0F57D3-1232-43BC-9D76-55DAABF55389"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Rainbow_StickerAssetDefinition",
+    "stickerId": "Rainbow",
+    "bundle": "f818e2e9512eb8d494d2c982c57245a8.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Rainbow/SpineSkeleton/Rainbow.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Rainbow/SpineSkeleton/Rainbow.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Rainbow/SpineAtlas/Rainbow.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Rainbow/StaticTextures/Rainbow.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Rainbow_Play",
+          "id": 2138117557,
+          "guid": "31CB0F84-2859-4B65-9315-2E12010FF3B8"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "RaiseMyGlass_StickerAssetDefinition",
+    "stickerId": "RaiseMyGlass",
+    "bundle": "c58ecef6c18bb2a933afe3337b875470.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/RaiseMyGlass/SpineSkeleton/RaiseMyGlass.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/RaiseMyGlass/SpineSkeleton/RaiseMyGlass.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/RaiseMyGlass/SpineAtlas/RaiseMyGlass.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/RaiseMyGlass/StaticTextures/RaiseMyGlass.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_RaiseMyGlass_Play",
+          "id": 811176645,
+          "guid": "CAF7D642-6567-4B92-99AE-4668944A2C99"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Rock_StickerAssetDefinition",
+    "stickerId": "Rock",
+    "bundle": "d2d991a45cec9d8283e25014c7422f6b.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Rock/SpineSkeleton/Rock.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Rock/SpineSkeleton/Rock.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Rock/SpineAtlas/Rock.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Rock/StaticTextures/Rock.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_RockAndRoll_Play",
+          "id": 2226819062,
+          "guid": "B6CE5F2F-4FC7-4D25-8AAC-19D1037B3371"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Screaming_StickerAssetDefinition",
+    "stickerId": "Screaming",
+    "bundle": "1afca06f613835706df8e917e6bbdc0a.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Screaming/SpineSkeleton/Screaming.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Screaming/SpineSkeleton/Screaming.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Screaming/SpineAtlas/Screaming.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Screaming/StaticTextures/Screaming.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Afraid_Play",
+          "id": 3178981212,
+          "guid": "F0E5E73F-F4EC-4500-AA5E-842902965555"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Secret_StickerAssetDefinition",
+    "stickerId": "Secret",
+    "bundle": "f2f33948fe0f60d7538c7ef8f7ef14ed.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Secret/SpineSkeleton/Secret.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Secret/SpineSkeleton/Secret.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Secret/SpineAtlas/Secret.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Secret/StaticTextures/Secret.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Shh_Play",
+          "id": 2126614890,
+          "guid": "052C2C19-C702-4E03-898C-F1C457D8CBFD"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "SeeYa_StickerAssetDefinition",
+    "stickerId": "SeeYa",
+    "bundle": "851b745cd1ed1a61109a056cb7d25930.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/SeeYa/SpineSkeleton/SeeYa.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/SeeYa/SpineSkeleton/SeeYa.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/SeeYa/SpineAtlas/SeeYa.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/SeeYa/StaticTextures/SeeYa.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Bye_Play",
+          "id": 733710823,
+          "guid": "D51D5F4E-01C9-4852-9608-5F289E7248A6"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "SelfCareCup_StickerAssetDefinition",
+    "stickerId": "SelfCareCup",
+    "bundle": "096d10f21a8145afcb0837a084c39820.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/SelfCareCup/SpineSkeleton/SelfCareCup.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/SelfCareCup/SpineSkeleton/SelfCareCup.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/SelfCareCup/SpineAtlas/SelfCareCup.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/SelfCareCup/StaticTextures/SelfCareCup.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_RechargeAndRefresh_Play",
+          "id": 1268917858,
+          "guid": "B8349D51-89E8-45E7-9B4A-290942A3C26A"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Selfie_StickerAssetDefinition",
+    "stickerId": "Selfie",
+    "bundle": "04dfa4b25660672ec8d9e58bec34a653.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Selfie/SpineSkeleton/Selfie.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Selfie/SpineSkeleton/Selfie.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Selfie/SpineAtlas/Selfie.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Selfie/StaticTextures/Selfie.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Selfie_Play",
+          "id": 3100804083,
+          "guid": "01652C82-8E88-4A5D-9E18-FF03FDA8EAB6"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "SendTexto_StickerAssetDefinition",
+    "stickerId": "SendTexto",
+    "bundle": "7f4e0565a4872c3c36d5fe14f3f8bb58.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/SendTexto/SpineSkeleton/SendTexto.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/SendTexto/SpineSkeleton/SendTexto.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/SendTexto/SpineAtlas/SendTexto.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/SendTexto/StaticTextures/SendTexto.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_SendTexto_Play",
+          "id": 2910408185,
+          "guid": "E8711241-F6E3-4A4A-9671-AA7FAF39716A"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "SendingKiss_StickerAssetDefinition",
+    "stickerId": "SendingKiss",
+    "bundle": "dd576dbfa56253d621cbfea38e1c366f.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/SendingKiss/SpineSkeleton/SendingKiss.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/SendingKiss/SpineSkeleton/SendingKiss.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/SendingKiss/SpineAtlas/SendingKiss.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/SendingKiss/StaticTextures/SendingKiss.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_KissKissBaby_Play",
+          "id": 3257332627,
+          "guid": "8D7F797F-092F-4868-8CCF-E4FED9AB39C0"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "ShowOff_StickerAssetDefinition",
+    "stickerId": "ShowOff",
+    "bundle": "b5c03b0e1091bdd02d6bd311fb3f24b3.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/ShowOff/SpineSkeleton/ShowOff.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/ShowOff/SpineSkeleton/ShowOff.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/ShowOff/SpineAtlas/ShowOff.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/ShowOff/StaticTextures/ShowOff.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_ShowOff_Play",
+          "id": 699398869,
+          "guid": "D44CF21C-0C2B-4E97-B461-FFA41230BFB9"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Smiling_StickerAssetDefinition",
+    "stickerId": "Smiling",
+    "bundle": "34629269bdc7cbdd8cb2ab92bd54a476.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Smiling/SpineSkeleton/Smiling.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Smiling/SpineSkeleton/Smiling.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Smiling/SpineAtlas/Smiling.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Smiling/StaticTextures/Smiling.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Smile_Play",
+          "id": 4191820795,
+          "guid": "941B75B2-3191-432C-A2D1-0A8F8CC66CD5"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Speechless_StickerAssetDefinition",
+    "stickerId": "Speechless",
+    "bundle": "53fa6aed38fd1a1d48c889681fe4beca.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Speechless/SpineSkeleton/Speechless.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Speechless/SpineSkeleton/Speechless.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Speechless/SpineAtlas/Speechless.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Speechless/StaticTextures/Speechless.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Speechless_Play",
+          "id": 851669076,
+          "guid": "A949030C-B341-4450-AF8E-6DDF233B0E9A"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "StepMotherTongue_StickerAssetDefinition",
+    "stickerId": "StepMotherTongue",
+    "bundle": "14d3aa47703594449a13a32557722b8d.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/StepMotherTongue/SpineSkeleton/StepMotherTongue.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/StepMotherTongue/SpineSkeleton/StepMotherTongue.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/StepMotherTongue/SpineAtlas/StepMotherTongue.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/StepMotherTongue/StaticTextures/StepMotherTongue.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_StepMotherTongue_Play",
+          "id": 2641644574,
+          "guid": "405A1950-D2BE-4BBF-904E-4297D734F70F"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Sulking_StickerAssetDefinition",
+    "stickerId": "Sulking",
+    "bundle": "0737e00b0412aabf968399db2a9f8c31.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Sulking/SpineSkeleton/Sulking.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Sulking/SpineSkeleton/Sulking.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Sulking/SpineAtlas/Sulking.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Sulking/StaticTextures/Sulking.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Sulking_Play",
+          "id": 703530584,
+          "guid": "E5BA7EFE-AD8B-41D9-82F4-15D8817D38B1"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Surprised_StickerAssetDefinition",
+    "stickerId": "Surprised",
+    "bundle": "428cd032397b3a9c46f51c24220ecd2b.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Surprised/SpineSkeleton/Surprised.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Surprised/SpineSkeleton/Surprised.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Surprised/SpineAtlas/Surprised.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Surprised/StaticTextures/Surprised.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Surprised_Play",
+          "id": 1256936810,
+          "guid": "396FAE8F-A16C-41D4-95B1-02B996FBBD65"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Taunt_StickerAssetDefinition",
+    "stickerId": "Taunt",
+    "bundle": "cc9b364fcda9d8f8e168da516e2630d9.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Taunt/SpineSkeleton/Taunt.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Taunt/SpineSkeleton/Taunt.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Taunt/SpineAtlas/Taunt.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Taunt/StaticTextures/Taunt.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Taunt_Play",
+          "id": 1302239803,
+          "guid": "A04D49CA-FF09-43CA-AB90-F53CEFB68349"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Thanks_StickerAssetDefinition",
+    "stickerId": "Thanks",
+    "bundle": "2404c3c3587f68eacac0132607bb9f82.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Thanks/SpineSkeleton/Thanks.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Thanks/SpineSkeleton/Thanks.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Thanks/SpineAtlas/Thanks.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Thanks/StaticTextures/Thanks.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Thanks_Play",
+          "id": 950672974,
+          "guid": "E61346C4-B05C-40A9-8E95-16DD153D35F8"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Thinking_StickerAssetDefinition",
+    "stickerId": "Thinking",
+    "bundle": "9898e3a9af0116b8315937253f8cf078.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Thinking/SpineSkeleton/Thinking.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Thinking/SpineSkeleton/Thinking.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Thinking/SpineAtlas/Thinking.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Thinking/StaticTextures/Thinking.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Thinking_Play",
+          "id": 2832278095,
+          "guid": "5BBA5C19-ADF3-47BC-9463-887089FED481"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "ToughLuck_StickerAssetDefinition",
+    "stickerId": "ToughLuck",
+    "bundle": "2a7ad1d16c13e4dfeb3580d9fa830898.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/ToughLuck/SpineSkeleton/ToughLuck.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/ToughLuck/SpineSkeleton/ToughLuck.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/ToughLuck/SpineAtlas/ToughLuck.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/ToughLuck/StaticTextures/ToughLuck.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_ToughLuck_Play",
+          "id": 460881933,
+          "guid": "F77C216C-C087-4DDC-B8BD-00CBDC14B9A4"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "TurnEvil_StickerAssetDefinition",
+    "stickerId": "TurnEvil",
+    "bundle": "ce62998e89d02bf2cc3085ea9b3f9f56.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/TurnEvil/SpineSkeleton/TurnEvil.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/TurnEvil/SpineSkeleton/TurnEvil.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/TurnEvil/SpineAtlas/TurnEvil.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/TurnEvil/StaticTextures/TurnEvil.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_TurnEvil_Play",
+          "id": 1145967242,
+          "guid": "1559407E-C91E-458F-AEC2-FD0B4E1ADB60"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "UnicornLover_StickerAssetDefinition",
+    "stickerId": "UnicornLover",
+    "bundle": "affdfe7faa15340f5f462883d65969b3.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/UnicornLover/SpineSkeleton/UnicornLover.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/UnicornLover/SpineSkeleton/UnicornLover.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/UnicornLover/SpineAtlas/UnicornLover.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/UnicornLover/StaticTextures/UnicornLover.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_UnicornLover_Play",
+          "id": 397636633,
+          "guid": "87BDBEBA-8941-40F0-9E4D-D26EDC86F8FD"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "VampireSmile_StickerAssetDefinition",
+    "stickerId": "VampireSmile",
+    "bundle": "271869e1c30c5a72d4340b11209d4380.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/VampireSmile/SpineSkeleton/VampireSmile.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/VampireSmile/SpineSkeleton/VampireSmile.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/VampireSmile/SpineAtlas/VampireSmile.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/VampireSmile/StaticTextures/VampireSmile.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_VampireSmile_Play",
+          "id": 406517137,
+          "guid": "5EF5607E-4F1A-4CEB-B5C2-B251240B2FE4"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Vibing_StickerAssetDefinition",
+    "stickerId": "Vibing",
+    "bundle": "ee12d792251992ebaa30cecc66264f8e.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Vibing/SpineSkeleton/Vibing.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Vibing/SpineSkeleton/Vibing.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Vibing/SpineAtlas/Vibing.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Vibing/StaticTextures/Vibing.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Vibing_Play",
+          "id": 3467980356,
+          "guid": "30D85DB2-4D24-406C-A6AE-7510E568ED07"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Victory_StickerAssetDefinition",
+    "stickerId": "Victory",
+    "bundle": "bbf713c7f11ca24aa5501e0c47fd1362.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Victory/SpineSkeleton/Victory.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Victory/SpineSkeleton/Victory.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Victory/SpineAtlas/Victory.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Victory/StaticTextures/Victory.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_F_LevelUp_Play",
+          "id": 614980181,
+          "guid": "C3E82DCA-531B-4D0C-9997-87DFB25FB9B5"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "WantARose_StickerAssetDefinition",
+    "stickerId": "WantARose",
+    "bundle": "a88df1e055ba36cf81a97a2db2e9e47a.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/WantARose/SpineSkeleton/WantARose.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/WantARose/SpineSkeleton/WantARose.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/WantARose/SpineAtlas/WantARose.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/WantARose/StaticTextures/WantARose.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_WantARose_Play",
+          "id": 1675352633,
+          "guid": "676B3B3D-BD57-4E44-8DD2-3B1EF28E9504"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "WavingFan_StickerAssetDefinition",
+    "stickerId": "WavingFan",
+    "bundle": "8d4231c6e104ad010f51331ee5e96cd6.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/WavingFan/SpineSkeleton/WavingFan.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/WavingFan/SpineSkeleton/WavingFan.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/WavingFan/SpineAtlas/WavingFan.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/WavingFan/StaticTextures/WavingFan.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_WavingFan_Play",
+          "id": 416849700,
+          "guid": "DBAA0C0F-2149-4D21-B4C1-C77F767AE398"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "WhatAHeat_StickerAssetDefinition",
+    "stickerId": "WhatAHeat",
+    "bundle": "7e1c90418ee97f4e7e3562d1a499cc9c.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/WhatAHeat/SpineSkeleton/WhatAHeat.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/WhatAHeat/SpineSkeleton/WhatAHeat.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/WhatAHeat/SpineAtlas/WhatAHeat.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/WhatAHeat/StaticTextures/WhatAHeat.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_WhatAHeat_Play",
+          "id": 3932577444,
+          "guid": "509B81CC-3697-4968-A42C-393AA81196DC"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Wink_StickerAssetDefinition",
+    "stickerId": "Wink",
+    "bundle": "94dde19b68eacc61c03963fd4c7031e2.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Wink/SpineSkeleton/Wink.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Wink/SpineSkeleton/Wink.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Wink/SpineAtlas/Wink.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Wink/StaticTextures/Wink.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_Wink_Play",
+          "id": 3321322096,
+          "guid": "E55C1533-E3BE-4D17-9B5B-7687DA95A0EB"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "XmasGift_StickerAssetDefinition",
+    "stickerId": "XmasGift",
+    "bundle": "b861cf874b57c50de4f3e1435b8666a6.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/XmasGift/SpineSkeleton/XmasGift.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/XmasGift/SpineSkeleton/XmasGift.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/XmasGift/SpineAtlas/XmasGift.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/XmasGift/StaticTextures/XmasGift.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_XmasGift_Play",
+          "id": 1528659714,
+          "guid": "DBD00B76-5DA5-4355-BA93-C644BD50936F"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "Yes_StickerAssetDefinition",
+    "stickerId": "Yes",
+    "bundle": "3a6ac7ccf685365e8f2c45db947d56b5.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/Yes/SpineSkeleton/Yes.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/Yes/SpineSkeleton/Yes.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/Yes/SpineAtlas/Yes.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/Yes/StaticTextures/Yes.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_StarshipYes_Play",
+          "id": 3920380570,
+          "guid": "308B845B-BAD6-40A9-AC2B-676F112B0BB9"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "70sDiscoFever_StickerAssetDefinition",
+    "stickerId": "70sDiscoFever",
+    "bundle": "adbed2e8040db13e7c3cf4c0d619d8e8.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/70sDiscoFever/SpineSkeleton/70sDiscoFever.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/70sDiscoFever/SpineSkeleton/70sDiscoFever.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/70sDiscoFever/SpineAtlas/70sDiscoFever.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/70sDiscoFever/StaticTextures/70sDiscoFever.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_70sDiscoFever_Play",
+          "id": 3314450279,
+          "guid": "CC64344F-54D2-48D1-B66A-274F7CAFD9BD"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "GigaThink_StickerAssetDefinition",
+    "stickerId": "GigaThink",
+    "bundle": "a33cacaef43c073ded5f7585d225d58e.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/GigaThink/SpineSkeleton/GigaThink.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/GigaThink/SpineSkeleton/GigaThink.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/GigaThink/SpineAtlas/GigaThink.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/GigaThink/StaticTextures/GigaThink.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_GigaThink_Play",
+          "id": 1450879347,
+          "guid": "6336667F-C042-4EAA-8D8B-63C66BB022BF"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "StickerAssetDefinition",
+    "name": "HighNote_StickerAssetDefinition",
+    "stickerId": "HighNote",
+    "bundle": "53af88a823f9fb175cf8a0c50f318e2a.bundle",
+    "skeletonPath": "Assets/Data/Spine/Stickers/HighNote/SpineSkeleton/HighNote.skel",
+    "atlasPath": "Assets/Data/Spine/Stickers/HighNote/SpineSkeleton/HighNote.atlas",
+    "atlasTexturePath": "Assets/Data/Spine/Stickers/HighNote/SpineAtlas/HighNote.png",
+    "staticTexturePath": "Assets/Data/Spine/Stickers/HighNote/StaticTextures/HighNote.png",
+    "soundEvents": [
+      {
+        "delay": 0.0,
+        "wwiseEvent": {
+          "eventName": "STK_HighNote_Play",
+          "id": 410131779,
+          "guid": "D8AA4878-B2A2-4C6D-9B9C-4199895D1A66"
+        }
+      }
+    ]
+  }
+]

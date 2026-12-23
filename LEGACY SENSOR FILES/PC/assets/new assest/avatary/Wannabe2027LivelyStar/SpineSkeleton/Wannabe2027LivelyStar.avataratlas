@@ -1,0 +1,64 @@
+Wannabe2027LivelyStar_Base.png
+size:2607,2607
+filter:Linear,Linear
+Base/Hair_front 1_L
+bounds:1,54,878,112
+Base/Hair_front 1_R
+bounds:2392,333,711,86
+rotate:90
+Base/Hair_front 2_L
+bounds:2301,83,961,89
+rotate:90
+Base/Hair_front 2_R
+bounds:2198,278,101,766
+Base/Hair_front 3_R
+bounds:2435,1338,108,867
+Base/Leg_L
+bounds:1,1432,1637,629
+Base/Leg_R
+bounds:1,2063,1883,543
+Base/Pelvis
+bounds:783,568,862,470
+rotate:90
+Base/Shoe_L
+bounds:783,236,637,330
+Base/Shoe_R
+bounds:1422,225,348,295
+rotate:90
+Base/Torso
+bounds:1,168,780,1262
+Base/arm_R
+bounds:1886,2207,706,399
+Base/braid_back_L
+bounds:2480,243,1093,104
+rotate:90
+Base/bun_L
+bounds:1719,301,406,291
+Base/bun_R
+bounds:2195,1046,205,390
+Base/ear_ring_L
+bounds:2392,165,78,166
+Base/ear_ring_R
+bounds:1886,2075,55,130
+Base/face
+bounds:1714,934,479,502
+Base/hair_braid_back
+bounds:1784,210,315,89
+Base/hand_L
+bounds:881,39,195,523
+rotate:90
+Base/hand_R
+bounds:1406,1,222,376
+rotate:90
+Base/lower_arm_L
+bounds:1974,1438,459,767
+Base/shoulder_L
+bounds:1640,1438,623,332
+rotate:90
+Base/shoulder_R
+bounds:1255,575,457,855
+Base/thumb_L
+bounds:1784,101,107,274
+rotate:90
+Base/upperarm_L
+bounds:1714,594,482,338

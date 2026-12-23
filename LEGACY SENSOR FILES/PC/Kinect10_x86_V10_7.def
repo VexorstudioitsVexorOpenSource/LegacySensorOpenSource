@@ -1,0 +1,10 @@
+LIBRARY "Kinect10"
+EXPORTS
+    NuiGetSensorCount=_NuiGetSensorCount@4 @5
+    NuiCreateSensorByIndex=_NuiCreateSensorByIndex@8 @6
+    NuiImageGetColorPixelCoordinatesFromDepthPixel=_NuiImageGetColorPixelCoordinatesFromDepthPixel@28 @9
+    NuiShutdown=_NuiShutdown@0 @16
+    NuiSkeletonGetNextFrame=_NuiSkeletonGetNextFrame@8 @17
+    NuiCreateSensorById=_NuiCreateSensorById@8 @21
+    NuiSetDeviceStatusCallback=_NuiSetDeviceStatusCallback@8 @22
+    NuiSkeletonSetTrackedSkeletons=_NuiSkeletonSetTrackedSkeletons@4 @26

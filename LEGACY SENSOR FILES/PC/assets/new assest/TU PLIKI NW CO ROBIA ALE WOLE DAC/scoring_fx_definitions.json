@@ -1,0 +1,580 @@
+[
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_Aqua_SkeletonData",
+    "scoringFxName": "Aqua",
+    "bundle": "c50ae7c71ba619537de725f59f6f944a.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 1,
+      "applyAdditiveMaterial": 1,
+      "additiveMaterials": [
+        {
+          "pageName": "ScoringFX_Aqua.png",
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": -6677484237692123281
+          }
+        }
+      ],
+      "multiplyMaterials": [],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/Aqua/ScoringFX_Aqua.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/Aqua/ScoringFX_Aqua.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/Aqua/ScoringFX_Aqua.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_Aqua.png"
+  },
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_Basic_SkeletonData",
+    "scoringFxName": "Basic",
+    "bundle": "de7b929fd02fb91aa7d668428dec3b81.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 1,
+      "applyAdditiveMaterial": 1,
+      "additiveMaterials": [
+        {
+          "pageName": "ScoringFX_Basic.png",
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": -594219217686430773
+          }
+        }
+      ],
+      "multiplyMaterials": [],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/Basic/ScoringFX_Basic.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/Basic/ScoringFX_Basic.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/Basic/ScoringFX_Basic.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_Basic.png"
+  },
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_Candy_SkeletonData",
+    "scoringFxName": "Candy",
+    "bundle": "b58381d6e1eb17b12d78db144c4d4f1c.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 1,
+      "applyAdditiveMaterial": 1,
+      "additiveMaterials": [
+        {
+          "pageName": "ScoringFX_Candy.png",
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": -1112857627970364936
+          }
+        }
+      ],
+      "multiplyMaterials": [],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/Candy/ScoringFX_Candy.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/Candy/ScoringFX_Candy.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/Candy/ScoringFX_Candy.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_Candy.png"
+  },
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_Celebration_SkeletonData",
+    "scoringFxName": "Celebration",
+    "bundle": "4b30ab354d3a2c97d45fa3a3f471ed46.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 0,
+      "applyAdditiveMaterial": 0,
+      "additiveMaterials": [],
+      "multiplyMaterials": [],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/Celebration/ScoringFX_Celebration.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/Celebration/ScoringFX_Celebration.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/Celebration/ScoringFX_Celebration.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_Celebration.png"
+  },
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_Christmas_SkeletonData",
+    "scoringFxName": "Christmas",
+    "bundle": "4da8c486f7f4fd31c9f9790aae5f24d1.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 1,
+      "applyAdditiveMaterial": 1,
+      "additiveMaterials": [
+        {
+          "pageName": "ScoringFX_Christmas.png",
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 6622291125076055201
+          }
+        }
+      ],
+      "multiplyMaterials": [],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/Christmas/ScoringFX_Christmas.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/Christmas/ScoringFX_Christmas.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/Christmas/ScoringFX_Christmas.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_Christmas.png"
+  },
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_Confetti_SkeletonData",
+    "scoringFxName": "Confetti",
+    "bundle": "bb4e8380706e53338a9be6532845c1ee.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 1,
+      "applyAdditiveMaterial": 1,
+      "additiveMaterials": [
+        {
+          "pageName": "ScoringFX_Confetti.png",
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": -2815133031150722570
+          }
+        }
+      ],
+      "multiplyMaterials": [],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/Confetti/ScoringFX_Confetti.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/Confetti/ScoringFX_Confetti.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/Confetti/ScoringFX_Confetti.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_Confetti.png"
+  },
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_Flamepassion_SkeletonData",
+    "scoringFxName": "Flamepassion",
+    "bundle": "e5b252af9beb44e44bba81f735280273.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 1,
+      "applyAdditiveMaterial": 1,
+      "additiveMaterials": [
+        {
+          "pageName": "ScoringFX_Flamepassion.png",
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": -1184290706333432118
+          }
+        }
+      ],
+      "multiplyMaterials": [],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/Flamepassion/ScoringFX_Flamepassion.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/Flamepassion/ScoringFX_Flamepassion.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/Flamepassion/ScoringFX_Flamepassion.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_Flamepassion.png"
+  },
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_Flower_SkeletonData",
+    "scoringFxName": "Flower",
+    "bundle": "052c18afb8bf124a3e61011f2fd42561.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 1,
+      "applyAdditiveMaterial": 1,
+      "additiveMaterials": [
+        {
+          "pageName": "ScoringFX_Flower.png",
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": -4465128908669916005
+          }
+        }
+      ],
+      "multiplyMaterials": [],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/Flower/ScoringFX_Flower.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/Flower/ScoringFX_Flower.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/Flower/ScoringFX_Flower.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_Flower.png"
+  },
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_Glitter_SkeletonData",
+    "scoringFxName": "Glitter",
+    "bundle": "e7374d69cf46bf2688f3c0771702d572.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 1,
+      "applyAdditiveMaterial": 1,
+      "additiveMaterials": [
+        {
+          "pageName": "ScoringFX_Glitter.png",
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 6227411361244035250
+          }
+        }
+      ],
+      "multiplyMaterials": [],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/Glitter/ScoringFX_Glitter.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/Glitter/ScoringFX_Glitter.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/Glitter/ScoringFX_Glitter.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_Glitter.png"
+  },
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_Halloween_SkeletonData",
+    "scoringFxName": "Halloween",
+    "bundle": "db7f291ac5020685b156a4d19c4b3e7a.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 1,
+      "applyAdditiveMaterial": 1,
+      "additiveMaterials": [
+        {
+          "pageName": "ScoringFX_Halloween.png",
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 7734891323540401698
+          }
+        }
+      ],
+      "multiplyMaterials": [
+        {
+          "pageName": "ScoringFX_Halloween.png",
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": -4058706969648262573
+          }
+        }
+      ],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/Halloween/ScoringFX_Halloween.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/Halloween/ScoringFX_Halloween.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/Halloween/ScoringFX_Halloween.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_Halloween.png"
+  },
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_Heartlove_SkeletonData",
+    "scoringFxName": "Heartlove",
+    "bundle": "e501728fef609fd87b0f5f4d64a2d758.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 1,
+      "applyAdditiveMaterial": 1,
+      "additiveMaterials": [
+        {
+          "pageName": "ScoringFX_Heartlove.png",
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": -726714369826532550
+          }
+        }
+      ],
+      "multiplyMaterials": [],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/Heartlove/ScoringFX_Heartlove.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/Heartlove/ScoringFX_Heartlove.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/Heartlove/ScoringFX_Heartlove.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_Heartlove.png"
+  },
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_Magic_SkeletonData",
+    "scoringFxName": "Magic",
+    "bundle": "9588b4f4fd6cf4196dd09ccc4c0466fa.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 1,
+      "applyAdditiveMaterial": 1,
+      "additiveMaterials": [
+        {
+          "pageName": "ScoringFX_Magic.png",
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 3566794654662927171
+          }
+        }
+      ],
+      "multiplyMaterials": [],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/Magic/ScoringFX_Magic.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/Magic/ScoringFX_Magic.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/Magic/ScoringFX_Magic.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_Magic.png"
+  },
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_Megastar_SkeletonData",
+    "scoringFxName": "Megastar",
+    "bundle": "f293f53bcf5970d1a29510e5a4c96de7.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 0,
+      "applyAdditiveMaterial": 1,
+      "additiveMaterials": [],
+      "multiplyMaterials": [],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/Megastar/ScoringFX_Megastar.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/Megastar/ScoringFX_Megastar.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/Megastar/ScoringFX_Megastar.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_Megastar.png"
+  },
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_Memphis_SkeletonData",
+    "scoringFxName": "Memphis",
+    "bundle": "cb3f0252b3fbdbe41cd41a3aeada0d26.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 1,
+      "applyAdditiveMaterial": 1,
+      "additiveMaterials": [
+        {
+          "pageName": "ScoringFX_Memphis.png",
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 7161944277916484019
+          }
+        }
+      ],
+      "multiplyMaterials": [],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/Memphis/ScoringFX_Memphis.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/Memphis/ScoringFX_Memphis.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/Memphis/ScoringFX_Memphis.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_Memphis.png"
+  },
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_Neon_SkeletonData",
+    "scoringFxName": "Neon",
+    "bundle": "5aa521c1f42cadff8405732a2b5c5733.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 0,
+      "applyAdditiveMaterial": 0,
+      "additiveMaterials": [],
+      "multiplyMaterials": [],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/Neon/ScoringFX_Neon.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/Neon/ScoringFX_Neon.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/Neon/ScoringFX_Neon.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_Neon.png"
+  },
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_Olympus_SkeletonData",
+    "scoringFxName": "Olympus",
+    "bundle": "fbfa050598d513ac585f415f3a3711d0.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 1,
+      "applyAdditiveMaterial": 1,
+      "additiveMaterials": [
+        {
+          "pageName": "ScoringFX_Olympus.png",
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 7164526089630915415
+          }
+        }
+      ],
+      "multiplyMaterials": [],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/Olympus/ScoringFX_Olympus.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/Olympus/ScoringFX_Olympus.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/Olympus/ScoringFX_Olympus.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_Olympus.png"
+  },
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_RoadTrip_SkeletonData",
+    "scoringFxName": "RoadTrip",
+    "bundle": "bafec43393911a93595ee840486599f9.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 1,
+      "applyAdditiveMaterial": 1,
+      "additiveMaterials": [
+        {
+          "pageName": "ScoringFX_RoadTrip.png",
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": -2329650782487434986
+          }
+        }
+      ],
+      "multiplyMaterials": [],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/RoadTrip/ScoringFX_RoadTrip.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/RoadTrip/ScoringFX_RoadTrip.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/RoadTrip/ScoringFX_RoadTrip.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_RoadTrip.png"
+  },
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_Rosemolding_SkeletonData",
+    "scoringFxName": "Rosemolding",
+    "bundle": "e1021d9f16d2434f04cdde24b0f6d223.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 1,
+      "applyAdditiveMaterial": 1,
+      "additiveMaterials": [
+        {
+          "pageName": "ScoringFX_Rosemolding.png",
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 3550203842542258748
+          }
+        }
+      ],
+      "multiplyMaterials": [],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/Rosemolding/ScoringFX_Rosemolding.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/Rosemolding/ScoringFX_Rosemolding.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/Rosemolding/ScoringFX_Rosemolding.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_Rosemolding.png"
+  },
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_SparkleFirework_SkeletonData",
+    "scoringFxName": "SparkleFirework",
+    "bundle": "57928677d9d9f091e1c0791c504dd8fc.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 1,
+      "applyAdditiveMaterial": 1,
+      "additiveMaterials": [
+        {
+          "pageName": "ScoringFX_SparkleFirework.png",
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 8843618076482189696
+          }
+        }
+      ],
+      "multiplyMaterials": [],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/SparkleFirework/ScoringFX_SparkleFirework.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/SparkleFirework/ScoringFX_SparkleFirework.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/SparkleFirework/ScoringFX_SparkleFirework.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_SparkleFirework.png"
+  },
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_TropicalPlants_SkeletonData",
+    "scoringFxName": "TropicalPlants",
+    "bundle": "edffa001d98cf03cc6f6b8da29e178b1.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 1,
+      "applyAdditiveMaterial": 1,
+      "additiveMaterials": [
+        {
+          "pageName": "ScoringFX_TropicalPlants.png",
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 1315057511960266426
+          }
+        }
+      ],
+      "multiplyMaterials": [],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/TropicalPlants/ScoringFX_TropicalPlants.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/TropicalPlants/ScoringFX_TropicalPlants.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/TropicalPlants/ScoringFX_TropicalPlants.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_TropicalPlants.png"
+  },
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_Unicorn_SkeletonData",
+    "scoringFxName": "Unicorn",
+    "bundle": "7bc3003410db88d9652cd94357364e58.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 1,
+      "applyAdditiveMaterial": 0,
+      "additiveMaterials": [],
+      "multiplyMaterials": [
+        {
+          "pageName": "ScoringFX_Unicorn.png",
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 7418713290072882195
+          }
+        }
+      ],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/Unicorn/ScoringFX_Unicorn.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/Unicorn/ScoringFX_Unicorn.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/Unicorn/ScoringFX_Unicorn.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_Unicorn.png"
+  },
+  {
+    "kind": "ScoringFXSkeletonData",
+    "name": "ScoringFX_Y2K_SkeletonData",
+    "scoringFxName": "Y2K",
+    "bundle": "9d4684221f159b136a5a676114d6cc4c.bundle",
+    "scale": 0.009999999776482582,
+    "defaultMix": 0.20000000298023224,
+    "blendModeMaterials": {
+      "requiresBlendModeMaterials": 1,
+      "applyAdditiveMaterial": 1,
+      "additiveMaterials": [
+        {
+          "pageName": "ScoringFX_Y2K.png",
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 2868804030296289895
+          }
+        }
+      ],
+      "multiplyMaterials": [],
+      "screenMaterials": []
+    },
+    "skeletonPath": "Assets/Data/Spine/ScoringFXs/Y2K/ScoringFX_Y2K.skel",
+    "atlasPath": "Assets/Data/Spine/ScoringFXs/Y2K/ScoringFX_Y2K.atlas",
+    "texturePath": "Assets/Data/Spine/ScoringFXs/Y2K/ScoringFX_Y2K.png",
+    "thumbnailPath": "Assets/Data/Textures/Thumbnails/ScoringFXs/ScoringFX_Thumbnail_Y2K.png"
+  }
+]
